@@ -87,7 +87,6 @@
 /* Departure marker: a compact modernist destination board with a travelling perimeter light. */
 .hero .cta {
   --placard: #d9a441; --placard-ink: #21180f;
-  --streak: #00d9c5; --streak-core: #c5fff8;
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between;
   gap: 14px; width: clamp(188px, 16vw, 215px); min-height: 46px;
   box-sizing: border-box; padding: 8px 12px 8px 14px; margin-top: 2px;
@@ -101,14 +100,14 @@
   border-radius: 5px; pointer-events: none;
   background: conic-gradient(from -90deg,
     transparent 0deg 292deg,
-    rgba(0,217,197,.18) 302deg,
-    rgba(0,217,197,.72) 315deg,
-    var(--streak-core) 326deg,
-    rgba(0,217,197,.9) 337deg,
+    rgba(226,190,125,.10) 302deg,
+    rgba(255,239,204,.62) 315deg,
+    rgba(255,247,225,1) 326deg,
+    rgba(226,190,125,.58) 337deg,
     transparent 350deg 360deg);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor; mask-composite: exclude;
-  filter: blur(.65px) drop-shadow(0 0 4px rgba(0,217,197,.8)) drop-shadow(0 0 9px rgba(0,217,197,.38));
+  filter: blur(1.15px) drop-shadow(0 0 3px rgba(226,190,125,.24));
   animation: cta-orbit 5.8s linear infinite;
 }
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
@@ -128,7 +127,7 @@
 /* A short highlight sweeps clockwise around the full rectangular perimeter. */
 @keyframes cta-orbit { to { transform: rotate(360deg); } }
 .hero .cta:hover, .hero .cta:focus-visible {
-  transform: translateY(-1px); box-shadow: 0 3px 14px rgba(0,0,0,.25), 0 0 7px rgba(0,217,197,.2);
+  transform: translateY(-1px); box-shadow: 0 3px 14px rgba(0,0,0,.25), 0 0 7px rgba(226,190,125,.12);
 }
 .hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translateX(4px); }
 .hero .cta:focus-visible { outline: 2px solid var(--parch); outline-offset: 5px; }
