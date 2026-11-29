@@ -21,9 +21,8 @@ const latestSocio = socioPoliticalNotes[socioPoliticalNotes.length - 1];
 const latestDepot = depotFiles[depotFiles.length - 1];
 const latestStudy = positioningStudies[positioningStudies.length - 1];
 const latestCinema = cinemaNotes[cinemaNotes.length - 1];
-// "Latest tales" shows the two newest tales, and its last slot (the -1 position) is held by the newest Hot Take;
-// every row names the line it comes from (see `mixed` in TaleList).
-const recent = latestCinema ? [...newestFirst.slice(0, 2), latestCinema] : newestFirst.slice(0, 3);
+// Random Curly Tales stays a clean archive of its own; Hot Takes has a separate studio-floor feature below.
+const recent = newestFirst.slice(0, 3);
 const latestTale = newestFirst[0];
 
 const jsonld = {
@@ -150,7 +149,7 @@ const jsonld = {
       <h2 id="tales-title" data-split>Latest Random Curly Tales</h2>
       <span class="mono" style="color:var(--muted)">{pad(recent.length)} of {pad(tales.length)}</span>
     </div>
-    <TaleList items={recent} mixed />
+    <TaleList items={recent} />
     <a class="archive-cta" href={href('tales/')} data-cursor="link">
       <span class="mono">Next stop: the archive</span>
       <span class="arr" aria-hidden="true">&rarr;</span>
