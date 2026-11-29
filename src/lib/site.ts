@@ -59,7 +59,7 @@ export const SECTIONS: Record<Kind, {
     hail: 'Open the next breakdown', first: 'Back to the first breakdown', empty: 'The first campaign is waiting to be taken apart.',
   },
   positioning: {
-    dir: 'positioning', label: 'Brand Positioning Decoded', short: 'Brand Positioning Decoded', singular: 'Positioning Study', defaultColour: 'ganga',
+    dir: 'positioning', label: 'Brand Positioning Debugged', short: 'Brand Positioning Debugged', singular: 'Positioning Study', defaultColour: 'ganga',
     blurb: 'Independent brand-positioning studies, from market context and competitor choices to consumer insight and a defensible place in the market.',
     hail: 'Open the next study', first: 'Back to the first study', empty: 'The first brand is waiting to be debugged.',
   },
