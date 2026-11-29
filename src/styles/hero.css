@@ -84,44 +84,51 @@
 .hero .pull--ed cite::before { content: ''; width: 22px; height: 1px; background: currentColor; }
 
 
-/* Departure marker: compact, editorial and directional. */
+/* Departure marker: a minimal modernist destination board. */
 .hero .cta {
-  --placard: #d9a441; --placard-ink: #21180f;
-  position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center;
-  gap: 24px; width: clamp(210px, 18vw, 250px); min-height: 48px;
-  box-sizing: border-box; padding: 10px 30px 10px 18px; margin-top: 2px;
-  color: var(--placard-ink); background: #0d0a07;
-  clip-path: polygon(0 0, 88% 0, 100% 50%, 88% 100%, 0 100%);
-  text-decoration: none; filter: drop-shadow(0 3px 5px rgba(0,0,0,.32));
-  transition: transform .22s ease, filter .22s ease;
+  --placard: #d9a441; --placard-ink: #21180f; --halo: rgba(226,190,125,.72);
+  position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between;
+  gap: 22px; width: clamp(230px, 21vw, 285px); min-height: 54px;
+  box-sizing: border-box; padding: 12px 17px 12px 19px; margin-top: 2px;
+  color: var(--placard-ink); background: var(--placard);
+  border: 1px solid rgba(239,211,158,.9); border-radius: 2px;
+  text-decoration: none; box-shadow: 0 2px 12px rgba(0,0,0,.2);
+  transition: transform .22s ease, box-shadow .22s ease, background-color .22s ease;
 }
 .hero .cta::before {
-  content: ''; position: absolute; z-index: 0; inset: 3px;
-  background: var(--placard);
-  box-shadow: inset 0 0 0 1px var(--placard-ink);
-  clip-path: polygon(0 0, 87.5% 0, 100% 50%, 87.5% 100%, 0 100%);
-  pointer-events: none;
+  content: ''; position: absolute; z-index: 2; inset: -2px; padding: 1.5px;
+  border-radius: 3px; pointer-events: none;
+  background: conic-gradient(from 0deg, transparent 0deg 275deg, rgba(226,190,125,.12) 292deg, rgba(255,239,204,.95) 315deg, rgba(226,190,125,.42) 330deg, transparent 348deg 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  filter: blur(1.4px); animation: cta-orbit 6s linear infinite;
 }
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
 .hero .cta-label {
+  position: relative; display: inline-block; padding-bottom: 7px;
   font-family: var(--f-mono); font-size: clamp(.68rem, .78vw, .78rem);
   font-weight: 700; line-height: 1.2; letter-spacing: .11em; text-transform: uppercase; white-space: nowrap;
+}
+.hero .cta-label::after {
+  content: ''; position: absolute; left: 0; bottom: 0; width: 54%; height: 1px;
+  background: rgba(33,24,15,.72);
 }
 .hero .cta-arrow {
   position: relative; z-index: 1; display: inline-block; flex: 0 0 auto; font-family: var(--f-mono);
   font-size: 1.25rem; line-height: 1; transition: transform .22s ease;
 }
+@keyframes cta-orbit { to { transform: rotate(360deg); } }
 .hero .cta:hover, .hero .cta:focus-visible {
-  transform: translateY(-2px); filter: drop-shadow(0 7px 8px rgba(0,0,0,.4));
+  transform: translateY(-1px); box-shadow: 0 3px 17px rgba(0,0,0,.26), 0 0 9px rgba(226,190,125,.13);
 }
 .hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translateX(4px); }
 .hero .cta:focus-visible { outline: 2px solid var(--parch); outline-offset: 5px; }
 @media (max-width: 760px) {
-  .hero .cta { width: 190px; min-height: 40px; gap: 15px; padding: 7px 22px 7px 13px; }
+  .hero .cta { width: 205px; min-height: 46px; gap: 15px; padding: 10px 14px 10px 15px; }
   .hero .cta-label { font-size: .59rem; letter-spacing: .085em; }
   .hero .cta-arrow { font-size: 1.05rem; }
 }
-@media (prefers-reduced-motion: reduce) { .hero .cta, .hero .cta-arrow { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .hero .cta, .hero .cta-arrow { transition: none; } .hero .cta::before { animation: none; } }
 
 /* a torn parchment edge along the bottom */
 .hero .torn { position: absolute; left: 0; right: 0; bottom: -1px; height: clamp(40px, 7vh, 74px); z-index: 3; pointer-events: none;
