@@ -179,15 +179,12 @@ function parse(file: string, text: string) {
 const parsed = Object.entries(rawArticles).map(([file, text]) => parse(file, text));
 parsed.sort((a, b) => (a.date + a.slug).localeCompare(b.date + b.slug));
 
-/** Each line numbers its newest-first archive from 1, independently of every other line. */
-const totals: Record<Kind, number> = { tale: 0, socio: 0, depot: 0, positioning: 0, cinema: 0 };
-for (const article of parsed) totals[article.kind]++;
+/** Each line numbers its pieces oldest-first from 1, independently of every other line. */
 const counters: Record<Kind, number> = { tale: 0, socio: 0, depot: 0, positioning: 0, cinema: 0 };
 const everything: Tale[] = parsed.map((a) => {
   const sec = SECTIONS[a.kind];
-  const i = counters[a.kind]++;
-  // The archive is newest first, so the newest article is No. 1 in its own line.
-  const no = totals[a.kind] - i;
+  // parsed is chronological, so every line begins at No. 1 and advances with each publication.
+  const no = ++counters[a.kind];
   // tales take turns through the city's colours; the other lines have a colour of their own
   const fallback = a.kind === 'tale' ? ROTATION[i % ROTATION.length] : sec.defaultColour;
   const key = COLOURS[a.colourKey] ? a.colourKey : fallback;
