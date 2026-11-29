@@ -73,7 +73,7 @@ const favicon = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www
   </a>
   <nav class="nav mono" id="site-nav" aria-label="Main">
     {KINDS.map((k) => (
-      <a href={href(`${SECTIONS[k].dir}/`)} data-cursor="link" data-kind={k} aria-current={page === 'archive' && Astro.url.pathname.includes(`/${SECTIONS[k].dir}/`) ? 'page' : undefined}>{SECTIONS[k].short}</a>
+      <a href={href(`${SECTIONS[k].dir}/`)} data-cursor="link" data-kind={k} aria-current={page === 'archive' && Astro.url.pathname.includes(`/${SECTIONS[k].dir}/`) ? 'page' : undefined}>{SECTIONS[k].label}</a>
     ))}
     <a class="nav-extra" href={href('#about')} data-cursor="link">About</a>
     <a class="nav-extra nav-cta-m" href={href('archive/')} data-cursor="link">Enter the archive</a>
