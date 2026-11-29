@@ -1,6 +1,6 @@
 ---
-// The route map holds the three depot-based sections. Hot Takes has its own studio-floor feature
-// on the homepage and its own archive, deliberately outside this map.
+// Four editorial lines share the route map. Hot Takes keeps its own studio-floor feature
+// and archive, deliberately outside this map.
 // Each mapped line is a window onto its stops: three show at a time, and once a line grows past
 // three it can be swiped or stepped with the arrows. An empty line shows its next stop.
 import Icon from './Icon.astro';
@@ -19,12 +19,12 @@ const lines = KINDS.filter((k) => k !== 'cinema').map((k, i) => {
   <div class="routes-head">
     <div class="rm-head-copy">
       <div class="eyebrow mono">The route map</div>
-      <h2 id="routes-title" data-split>Three lines, <em>one depot.</em></h2>
-      <p data-reveal>Tales are the main line. Depot Files take campaigns apart. The Brand Positioning Lab is the strategy branch: original exercises in market context, competitors, consumer insight and the place a brand can credibly own. Hot Takes has its own screening-room space, separate from the depot map. Every dot here is a published stop.</p>
+      <h2 id="routes-title" data-split>Four lines, <em>one city.</em></h2>
+      <p data-reveal>Random Curly Tales is the main line. Dexter's Socio-Political Lab follows society, politics and public life. Campaign Crushers takes advertising work apart. Brand Positioning Debugged investigates the choices behind a brand's place in the market. Hot Takes keeps its own screening-room space, separate from this map. Every dot here is a published stop.</p>
     </div>
-    <ol class="rm-podium" role="list" aria-label="Order of preference: Tales first, Depot Files second, Brand Positioning Lab third" data-reveal>
-      {[lines[1], lines[0], lines[2]].map((l) => {
-        const rank = l.k === 'tale' ? 1 : l.k === 'depot' ? 2 : 3;
+    <ol class="rm-podium" role="list" aria-label="The four editorial lines: Random Curly Tales, Dexter's Socio-Political Lab, Campaign Crushers, Brand Positioning Debugged" data-reveal>
+      {lines.map((l) => {
+        const rank = l.no;
         return (
           <li class={`rm-pod rm-pod-${rank}`} style={`--c:${l.colour}`}>
             <a class="rm-pod-link" href={href(`${l.sec.dir}/`)} data-cursor="link">
