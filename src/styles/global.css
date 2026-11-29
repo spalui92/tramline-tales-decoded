@@ -467,6 +467,7 @@ html.reduced .board .track { transform: none !important; }
 .prose > p:first-child::first-letter { float: left; font-family: var(--f-display); font-size: 5.4em; line-height: 0.8; padding: 0.06em 0.1em 0 0; color: var(--accent); }
 .prose h2 { font-family: var(--f-display); font-weight: 400; font-size: clamp(36px, 3.6vw, 54px); line-height: 1; letter-spacing: -0.015em; margin: 2.2em 0 0.7em; text-wrap: balance; }
 .prose h2 .sec { display: block; font-family: var(--f-mono); font-size: 12px; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 14px; }
+.prose h3.subhead { font-family: var(--f-display); font-weight: 400; font-size: clamp(25px, 2.25vw, 34px); line-height: 1.08; letter-spacing: -0.01em; margin: 1.65em 0 0.55em; color: var(--paper); text-wrap: balance; }
 .prose ol.az { list-style: none; padding: 0; margin: 1.6em 0; border-top: 1px solid var(--line); }
 .prose ol.az li { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 10px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .prose ol.az .mk { font-family: var(--f-mono); color: var(--accent); font-size: 16px; padding-top: 0.2em; }
