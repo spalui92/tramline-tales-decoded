@@ -183,8 +183,9 @@ parsed.sort((a, b) => (a.date + a.slug).localeCompare(b.date + b.slug));
 const counters: Record<Kind, number> = { tale: 0, socio: 0, depot: 0, positioning: 0, cinema: 0 };
 const everything: Tale[] = parsed.map((a) => {
   const sec = SECTIONS[a.kind];
+  const i = counters[a.kind]++;
   // parsed is chronological, so every line begins at No. 1 and advances with each publication.
-  const no = ++counters[a.kind];
+  const no = i + 1;
   // tales take turns through the city's colours; the other lines have a colour of their own
   const fallback = a.kind === 'tale' ? ROTATION[i % ROTATION.length] : sec.defaultColour;
   const key = COLOURS[a.colourKey] ? a.colourKey : fallback;
