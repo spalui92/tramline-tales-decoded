@@ -84,12 +84,12 @@
 .hero .pull--ed cite::before { content: ''; width: 22px; height: 1px; background: currentColor; }
 
 
-/* Departure marker: a compact modernist destination board with a travelling perimeter light. */
+/* Departure marker: a slim, modernist destination board. */
 .hero .cta {
   --placard: #d9a441; --placard-ink: #21180f;
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between;
-  gap: 14px; width: clamp(188px, 16vw, 215px); min-height: 38px;
-  box-sizing: border-box; padding: 5px 12px 5px 14px; margin-top: 2px;
+  gap: 12px; width: clamp(188px, 16vw, 215px); min-height: 30px;
+  box-sizing: border-box; padding: 3px 10px 3px 12px; margin-top: 2px;
   color: var(--placard-ink); background: var(--placard);
   border: 1px solid rgba(239,211,158,.9); border-radius: 3px;
   text-decoration: none; box-shadow: 0 2px 10px rgba(0,0,0,.2);
@@ -97,7 +97,7 @@
 }
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
 .hero .cta-label {
-  position: relative; display: inline-block; padding-bottom: 5px;
+  position: relative; display: inline-block; padding-bottom: 3px;
   font-family: var(--f-mono); font-size: clamp(.76rem, .88vw, .88rem);
   font-weight: 700; line-height: 1.2; letter-spacing: .085em; text-transform: uppercase; white-space: nowrap;
 }
@@ -107,7 +107,7 @@
 }
 .hero .cta-arrow {
   position: relative; z-index: 1; display: inline-block; flex: 0 0 auto; font-family: var(--f-mono);
-  font-size: 1.25rem; line-height: 1; transition: transform .22s ease;
+  font-size: 1.1rem; line-height: 1; transition: transform .22s ease;
 }
 .hero .cta:hover, .hero .cta:focus-visible {
   transform: translateY(-1px); box-shadow: 0 3px 14px rgba(0,0,0,.25);
@@ -115,9 +115,9 @@
 .hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translateX(4px); }
 .hero .cta:focus-visible { outline: 2px solid var(--parch); outline-offset: 5px; }
 @media (max-width: 760px) {
-  .hero .cta { width: 176px; min-height: 36px; gap: 10px; padding: 5px 10px 5px 12px; }
+  .hero .cta { width: 176px; min-height: 28px; gap: 8px; padding: 3px 9px 3px 10px; }
   .hero .cta-label { font-size: .68rem; letter-spacing: .075em; }
-  .hero .cta-arrow { font-size: 1.05rem; }
+  .hero .cta-arrow { font-size: .95rem; }
 }
 @media (prefers-reduced-motion: reduce) { .hero .cta, .hero .cta-arrow { transition: none; } }
 
