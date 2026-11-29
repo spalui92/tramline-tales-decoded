@@ -84,56 +84,43 @@
 .hero .pull--ed cite::before { content: ''; width: 22px; height: 1px; background: currentColor; }
 
 
-/* Departure placard: a small, tactile sign rather than a conventional rectangular button. */
+/* Departure marker: compact, editorial and directional. */
 .hero .cta {
   --placard: #d9a441; --placard-ink: #21180f;
-  position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between;
-  gap: clamp(16px, 2vw, 28px); min-width: clamp(230px, 19vw, 300px);
-  box-sizing: border-box; padding: 11px 13px 11px 20px; margin-top: 2px;
+  position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center;
+  gap: 24px; width: clamp(210px, 18vw, 250px); min-height: 48px;
+  box-sizing: border-box; padding: 10px 30px 10px 18px; margin-top: 2px;
   color: var(--placard-ink); background: var(--placard);
-  clip-path: polygon(0 0, 82% 0, 100% 50%, 82% 100%, 0 100%);
-  text-decoration: none; filter: drop-shadow(0 5px 8px rgba(0,0,0,.42));
-  transition: transform .24s ease, filter .24s ease;
+  clip-path: polygon(0 0, 88% 0, 100% 50%, 88% 100%, 0 100%);
+  text-decoration: none; filter: drop-shadow(0 3px 5px rgba(0,0,0,.32));
+  transition: transform .22s ease, filter .22s ease;
 }
 .hero .cta::before {
-  content: ''; position: absolute; z-index: -1; inset: 5px 8px 5px 5px;
-  border: 1px solid rgba(33,24,15,.78);
-  clip-path: polygon(0 0, 82% 0, 100% 50%, 82% 100%, 0 100%);
+  content: ''; position: absolute; z-index: -1; inset: 4px 7px 4px 4px;
+  border: 1px solid rgba(33,24,15,.65);
+  clip-path: polygon(0 0, 88% 0, 100% 50%, 88% 100%, 0 100%);
   pointer-events: none;
 }
-.hero .cta-copy { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.hero .cta-kicker {
-  font-family: var(--f-mono); font-size: .55rem; font-weight: 600; line-height: 1.2;
-  letter-spacing: .2em; text-transform: uppercase; opacity: .72;
-}
+.hero .cta-copy { display: block; min-width: 0; }
 .hero .cta-label {
-  font-family: var(--f-mono); font-size: clamp(.68rem, .78vw, .8rem);
-  font-weight: 700; line-height: 1.25; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap;
+  font-family: var(--f-mono); font-size: clamp(.68rem, .78vw, .78rem);
+  font-weight: 700; line-height: 1.2; letter-spacing: .11em; text-transform: uppercase; white-space: nowrap;
 }
 .hero .cta-arrow {
-  display: grid; place-items: center; flex: 0 0 33px; width: 33px; height: 33px;
-  border: 1px solid rgba(33,24,15,.68); border-radius: 50%;
-  font-family: var(--f-mono); font-size: 1.35rem; line-height: 1;
-  transition: transform .24s ease, background .24s ease;
+  display: inline-block; flex: 0 0 auto; font-family: var(--f-mono);
+  font-size: 1.25rem; line-height: 1; transition: transform .22s ease;
 }
-.hero .cta-arrow span { transform: translateY(-1px); }
 .hero .cta:hover, .hero .cta:focus-visible {
-  transform: translateY(-3px); filter: drop-shadow(0 9px 12px rgba(0,0,0,.5));
-  outline: none;
+  transform: translateY(-2px); filter: drop-shadow(0 7px 8px rgba(0,0,0,.4));
 }
-.hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow {
-  transform: translateX(5px); background: rgba(33,24,15,.1);
-}
+.hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translateX(4px); }
 .hero .cta:focus-visible { outline: 2px solid var(--parch); outline-offset: 5px; }
 @media (max-width: 760px) {
-  .hero .cta { width: fit-content; max-width: 100%; min-width: 0; gap: 14px; padding: 9px 10px 9px 15px; }
-  .hero .cta-kicker { font-size: .48rem; letter-spacing: .17em; }
-  .hero .cta-label { font-size: .64rem; letter-spacing: .1em; }
-  .hero .cta-arrow { flex-basis: 29px; width: 29px; height: 29px; font-size: 1.1rem; }
+  .hero .cta { width: 205px; min-height: 43px; gap: 17px; padding: 8px 25px 8px 15px; }
+  .hero .cta-label { font-size: .62rem; letter-spacing: .09em; }
+  .hero .cta-arrow { font-size: 1.1rem; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .hero .cta, .hero .cta-arrow { transition: none; }
-}
+@media (prefers-reduced-motion: reduce) { .hero .cta, .hero .cta-arrow { transition: none; } }
 
 /* a torn parchment edge along the bottom */
 .hero .torn { position: absolute; left: 0; right: 0; bottom: -1px; height: clamp(40px, 7vh, 74px); z-index: 3; pointer-events: none;
