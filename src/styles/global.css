@@ -474,7 +474,14 @@ html.reduced .board .track { transform: none !important; }
 .prose blockquote.said { margin: 2.2em 0; padding: 0; text-align: center; }
 .prose blockquote.said .dd { display: block; font-family: var(--f-display); color: var(--accent); font-size: 40px; line-height: 1; margin-bottom: 14px; }
 .prose blockquote.said .line { display: block; font-family: var(--f-display); font-style: italic; font-size: clamp(32px, 3.4vw, 50px); line-height: 1.04; letter-spacing: -0.01em; text-wrap: balance; }
-.prose blockquote.said .gloss { display: block; margin-top: 16px; color: var(--paper-dim); font-size: 0.92em; text-wrap: balance; }
+.prose blockquote.said .speaker { display: block; margin-top: 20px; color: var(--paper); font-family: var(--f-mono); font-size: clamp(10px, 0.82vw, 12px); line-height: 1.5; letter-spacing: .13em; text-transform: uppercase; text-wrap: balance; }
+.prose blockquote.said .source { display: block; margin-top: 5px; color: var(--paper-dim); font-family: var(--f-mono); font-size: 10px; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase; opacity: .78; text-wrap: balance; }
+@media (max-width: 640px) {
+  .prose blockquote.said { margin: 2em 0; }
+  .prose blockquote.said .line { font-size: clamp(28px, 8vw, 38px); }
+  .prose blockquote.said .speaker { margin-top: 15px; font-size: 9.5px; letter-spacing: .1em; }
+  .prose blockquote.said .source { font-size: 9px; }
+}
 /* the signpost: a green cast-iron tram pole with old enamel street signs bolted to it, pointing left and right,
    the way Kolkata's blue-and-cream street names hang at a corner. Chipped edges, rust at the bolts, a little dust.
    (On phones the pole runs down the left edge and every sign points to its right.) */
