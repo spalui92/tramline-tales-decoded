@@ -1,4 +1,4 @@
-/* ---------- header: brand, three line links, "Enter the Archive" ----------
+/* ---------- header: brand, five editorial links, "Enter the Archive" ----------
    Sits under the tram wire (global.css) in the same dusk-fade panel (overrides.css). Wide screens centre the links
    and put the archive button at the right; below 980px the links fold into a menu. */
 .site-header { --amber: #d9a441; --parch: #e0cfa5; gap: 20px; }
