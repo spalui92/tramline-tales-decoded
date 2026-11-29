@@ -179,16 +179,20 @@ function parse(file: string, text: string) {
 const parsed = Object.entries(rawArticles).map(([file, text]) => parse(file, text));
 parsed.sort((a, b) => (a.date + a.slug).localeCompare(b.date + b.slug));
 
-/** Oldest first within each line. Tale No. 1, Depot File No. 1 and Notice No. 1 each start their own count. */
+/** Each line numbers its newest-first archive from 1, independently of every other line. */
+const totals: Record<Kind, number> = { tale: 0, socio: 0, depot: 0, positioning: 0, cinema: 0 };
+for (const article of parsed) totals[article.kind]++;
 const counters: Record<Kind, number> = { tale: 0, socio: 0, depot: 0, positioning: 0, cinema: 0 };
 const everything: Tale[] = parsed.map((a) => {
   const sec = SECTIONS[a.kind];
   const i = counters[a.kind]++;
+  // The archive is newest first, so the newest article is No. 1 in its own line.
+  const no = totals[a.kind] - i;
   // tales take turns through the city's colours; the other lines have a colour of their own
   const fallback = a.kind === 'tale' ? ROTATION[i % ROTATION.length] : sec.defaultColour;
   const key = COLOURS[a.colourKey] ? a.colourKey : fallback;
   return {
-    ...a, path: `${sec.dir}/${a.slug}/`, no: i + 1, colour: COLOURS[key].hex, colourName: COLOURS[key].label,
+    ...a, path: `${sec.dir}/${a.slug}/`, no, colour: COLOURS[key].hex, colourName: COLOURS[key].label,
     minutes: Math.max(1, Math.round(a.words / 220)),
   };
 });
