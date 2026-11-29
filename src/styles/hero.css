@@ -109,10 +109,8 @@
   position: relative; z-index: 1; display: inline-block; flex: 0 0 auto; font-family: var(--f-mono);
   font-size: 1.25rem; line-height: 1; transition: transform .22s ease;
 }
-/* A short highlight sweeps clockwise around the full rectangular perimeter. */
-@keyframes cta-orbit { to { transform: rotate(360deg); } }
 .hero .cta:hover, .hero .cta:focus-visible {
-  transform: translateY(-1px); box-shadow: 0 3px 14px rgba(0,0,0,.25), 0 0 7px rgba(226,190,125,.12);
+  transform: translateY(-1px); box-shadow: 0 3px 14px rgba(0,0,0,.25);
 }
 .hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translateX(4px); }
 .hero .cta:focus-visible { outline: 2px solid var(--parch); outline-offset: 5px; }
@@ -121,7 +119,7 @@
   .hero .cta-label { font-size: .68rem; letter-spacing: .075em; }
   .hero .cta-arrow { font-size: 1.05rem; }
 }
-@media (prefers-reduced-motion: reduce) { .hero .cta, .hero .cta-arrow { transition: none; } .hero .cta::before { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .hero .cta, .hero .cta-arrow { transition: none; } }
 
 /* a torn parchment edge along the bottom */
 .hero .torn { position: absolute; left: 0; right: 0; bottom: -1px; height: clamp(40px, 7vh, 74px); z-index: 3; pointer-events: none;
