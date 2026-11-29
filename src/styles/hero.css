@@ -97,13 +97,13 @@
 }
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
 .hero .cta-label {
-  position: relative; display: inline-block; padding-bottom: 3px;
+  position: relative; display: inline-block; padding-bottom: 5px;
   font-family: var(--f-mono); font-size: clamp(.76rem, .88vw, .88rem);
   font-weight: 700; line-height: 1.2; letter-spacing: .085em; text-transform: uppercase; white-space: nowrap;
 }
 .hero .cta-label::after {
-  content: ''; position: absolute; left: 0; bottom: 0; width: 34%; height: 1px;
-  background: rgba(33,24,15,.72);
+  content: ''; position: absolute; left: 0; bottom: 0; width: 18px; height: 2px;
+  background: #7a2a1f;
 }
 .hero .cta-arrow {
   position: relative; z-index: 1; display: inline-block; flex: 0 0 auto; font-family: var(--f-mono);
