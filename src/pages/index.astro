@@ -16,7 +16,7 @@ import '../styles/hero.css';
 // the tale lists further down still show tales only.
 const latest = piecesNewestFirst[0];
 const latestSec = SECTIONS[latest.kind];
-const latestWord = latest.kind === 'tale' ? 'tale' : latest.kind === 'depot' ? 'file' : latest.kind === 'cinema' ? 'take' : 'study';
+const latestWord = latest.kind === 'tale' ? 'tale' : latest.kind === 'socio' ? 'lab note' : latest.kind === 'depot' ? 'campaign breakdown' : latest.kind === 'cinema' ? 'take' : 'study';
 const latestSocio = socioPoliticalNotes[socioPoliticalNotes.length - 1];
 const latestDepot = depotFiles[depotFiles.length - 1];
 const latestStudy = positioningStudies[positioningStudies.length - 1];
@@ -158,7 +158,7 @@ const jsonld = {
     </a>
   </section>
 
-  <!-- THE ROUTE MAP: the two branch lines, one stop for every piece -->
+  <!-- THE ROUTE MAP: four editorial lines, one stop for every piece -->
   <RouteMap />
 
   <!-- HOT TAKES: the cinema desk gets its own studio-floor space -->
