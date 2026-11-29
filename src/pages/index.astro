@@ -8,15 +8,16 @@ import StudioCut from '../components/StudioCut.astro';
 import Icon from '../components/Icon.astro';
 import Clip from '../components/Clip.astro';
 import { Image } from 'astro:assets';
-import { cfg, tales, newestFirst, piecesNewestFirst, SECTIONS, depotFiles, positioningStudies, cinemaNotes, href, absolute, shortDate, pad } from '../lib/site';
+import { cfg, tales, newestFirst, piecesNewestFirst, SECTIONS, socioPoliticalNotes, depotFiles, positioningStudies, cinemaNotes, href, absolute, shortDate, pad } from '../lib/site';
 import { windows } from '../lib/kolkata';
 import '../styles/hero.css';
 
-// The front page leads with the newest piece on any line (tale, depot file or Brand Lab study);
+// The front page leads with the newest piece across the editorial lines;
 // the tale lists further down still show tales only.
 const latest = piecesNewestFirst[0];
 const latestSec = SECTIONS[latest.kind];
 const latestWord = latest.kind === 'tale' ? 'tale' : latest.kind === 'depot' ? 'file' : latest.kind === 'cinema' ? 'take' : 'study';
+const latestSocio = socioPoliticalNotes[socioPoliticalNotes.length - 1];
 const latestDepot = depotFiles[depotFiles.length - 1];
 const latestStudy = positioningStudies[positioningStudies.length - 1];
 const latestCinema = cinemaNotes[cinemaNotes.length - 1];
@@ -109,47 +110,44 @@ const jsonld = {
       </svg></div>
       <div class="ticket-stack">
         {latestTale && <a class="route-ticket ticket-tale" href={href(latestTale.path)} data-cursor="Read" data-wipe={latestTale.colour} data-wipe-to={latestTale.title}>
-              <span class="ticket-stub"><strong>{pad(latestTale.no)}</strong><span class="mono">TRAMLINE<br />TALES</span></span>
-              <span class="ticket-body"><span class="mono ticket-category">THE MAIN LINE</span><span class="ticket-title">{latestTale.title}</span><span class="ticket-description">{latestTale.slug === '2026-11-28' ? 'Who owns the RF monogram?' : 'Essays on brands, media and the stories that outlive them.'}</span></span>
+              <span class="ticket-stub"><strong>{pad(latestTale.no)}</strong><span class="mono">RANDOM<br />CURLY TALES</span></span>
+              <span class="ticket-body"><span class="mono ticket-category">THE MAIN LINE</span><span class="ticket-title">{latestTale.title}</span><span class="ticket-description">{latestTale.slug === '2026-11-28' ? 'Who owns the RF monogram?' : 'Unexpected stories, cultural curiosities and ideas that take the scenic route.'}</span></span>
               <span class="ticket-arrow" aria-hidden="true">↗</span>
             </a>}
+        {latestSocio
+          ? <a class="route-ticket ticket-socio" href={href(latestSocio.path)} data-cursor="Read" data-wipe={latestSocio.colour} data-wipe-to={latestSocio.title}>
+              <span class="ticket-stub"><strong>{pad(latestSocio.no)}</strong><span class="mono">DEXTER'S<br />LAB</span></span>
+              <span class="ticket-body"><span class="mono ticket-category">SOCIETY · POLITICS · CULTURE</span><span class="ticket-title">{latestSocio.title}</span><span class="ticket-description">Ideas, power and public life, examined beyond the headlines.</span></span>
+              <span class="ticket-arrow" aria-hidden="true">↗</span>
+            </a>
+          : <a class="route-ticket ticket-socio" href={href('socio-political-lab/')} data-cursor="link"><span class="ticket-stub"><strong>02</strong><span class="mono">DEXTER'S<br />LAB</span></span><span class="ticket-body"><span class="mono ticket-category">SOCIETY · POLITICS · CULTURE</span><span class="ticket-title">Dexter's Socio-Political Lab</span><span class="ticket-description">Ideas, power and public life, examined beyond the headlines.</span></span><span class="ticket-arrow" aria-hidden="true">↗</span></a>}
         {latestDepot
           ? <a class="route-ticket ticket-depot" href={href(latestDepot.path)} data-cursor="Read" data-wipe={latestDepot.colour} data-wipe-to={latestDepot.title}>
-              <span class="ticket-stub"><strong>{pad(latestDepot.no)}</strong><span class="mono">DEPOT<br />FILES</span></span>
-              <span class="ticket-body"><span class="mono ticket-category">THE BRAND AUTOPSY</span><span class="ticket-title">{latestDepot.title}</span><span class="ticket-description">A closer look behind the creative work.</span></span>
+              <span class="ticket-stub"><strong>{pad(latestDepot.no)}</strong><span class="mono">CAMPAIGN<br />CRUSHERS</span></span>
+              <span class="ticket-body"><span class="mono ticket-category">THE CAMPAIGN WORKSHOP</span><span class="ticket-title">{latestDepot.title}</span><span class="ticket-description">The idea, audience and strategy behind work that makes people stop and look.</span></span>
               <span class="ticket-arrow" aria-hidden="true">↗</span>
             </a>
           : <a class="route-ticket ticket-depot" href={href('depot/')} data-cursor="link"><span class="ticket-stub"><strong>02</strong><span class="mono">DEPOT<br />FILES</span></span><span class="ticket-body"><span class="mono ticket-category">THE BRAND AUTOPSY</span><span class="ticket-title">First teardown coming soon</span></span><span class="ticket-arrow" aria-hidden="true">↗</span></a>}
         {latestStudy
           ? <a class="route-ticket ticket-positioning" href={href(latestStudy.path)} data-cursor="Read" data-wipe={latestStudy.colour} data-wipe-to={latestStudy.title}>
               <span class="ticket-stub"><strong>{pad(latestStudy.no)}</strong><span class="mono">BRAND<br />POSITIONING</span></span>
-              <span class="ticket-body"><span class="mono ticket-category">THE STRATEGY WORKSHOP</span><span class="ticket-title">{latestStudy.title}</span><span class="ticket-description">Market context, competitors, consumer insight and a fresh point of view.</span></span>
+              <span class="ticket-body"><span class="mono ticket-category">THE POSITIONING WORKBENCH</span><span class="ticket-title">{latestStudy.title}</span><span class="ticket-description">Market context, competitor choices, consumer insight and the position a brand can credibly own.</span></span>
               <span class="ticket-arrow" aria-hidden="true">↗</span>
             </a>
           : <a class="route-ticket ticket-positioning" href={href('positioning/')} data-cursor="link">
               <span class="ticket-stub"><strong>03</strong><span class="mono">BRAND<br />POSITIONING</span></span>
-              <span class="ticket-body"><span class="mono ticket-category">THE STRATEGY WORKSHOP</span><span class="ticket-title">Brand Positioning Lab</span><span class="ticket-description">Market context, competitors, consumer insight and a fresh point of view.</span></span>
+              <span class="ticket-body"><span class="mono ticket-category">THE STRATEGY WORKSHOP</span><span class="ticket-title">Brand Positioning Debugged</span><span class="ticket-description">Market context, competitors, consumer insight and a fresh point of view.</span></span>
               <span class="ticket-arrow" aria-hidden="true">↗</span>
             </a>}
-        {latestCinema
-          ? <a class="route-ticket ticket-cinema" href={href(latestCinema.path)} data-cursor="Read" data-wipe={latestCinema.colour} data-wipe-to={latestCinema.title}>
-              <span class="ticket-stub"><strong>{pad(latestCinema.no)}</strong><span class="mono">HOT<br />TAKES</span></span>
-              <span class="ticket-body"><span class="mono ticket-category">FILMS. FRAMES. PERSPECTIVES.</span><span class="ticket-title">{latestCinema.title}</span><span class="ticket-description">Films, series and documentaries, read closely.</span></span>
-              <span class="ticket-arrow" aria-hidden="true">↗</span>
-            </a>
-          : <a class="route-ticket ticket-cinema" href={href('hot-takes/')} data-cursor="link">
-              <span class="ticket-stub"><strong>04</strong><span class="mono">HOT<br />TAKES</span></span>
-              <span class="ticket-body"><span class="mono ticket-category">FILMS. FRAMES. PERSPECTIVES.</span><span class="ticket-title">Hot Takes</span><span class="ticket-description">Films, series and documentaries, read closely.</span></span>
-              <span class="ticket-arrow" aria-hidden="true">↗</span>
-            </a>}
+
       </div>
     </div>
   </section>
 
-  <!-- THE LATEST THREE TALES -->
+  <!-- THE LATEST RANDOM CURLY TALES -->
   <section class="section wrap latest" id="tales" aria-labelledby="tales-title">
     <div class="tales-head">
-      <h2 id="tales-title" data-split>Latest tales</h2>
+      <h2 id="tales-title" data-split>Latest Random Curly Tales</h2>
       <span class="mono" style="color:var(--muted)">{pad(recent.length)} of {pad(tales.length)}</span>
     </div>
     <TaleList items={recent} mixed />
@@ -173,8 +171,9 @@ const jsonld = {
       <h2 id="about-title" data-split>Notes from the <em>window seat.</em></h2>
     </div>
     <div class="copy" data-reveal>
-      <p>Some cities stay behind when you leave them. Kolkata doesn't. It follows you home in the rattle of tracks, the yellow flash of a taxi, the half-heard sales pitch from a television set. Tramline Tales lives somewhere in that afterglow, where ordinary things begin to look slightly more interesting.</p>
-      <p>These are notes from the window seat: brands behaving like stories, media behaving like memory, and marketing hiding in plain sight. Nothing here is too ordinary to question. Some stops are brief. Some thoughts stay with you long after the tram has moved on.</p>
+      <p>Some cities stay behind when you leave them. Kolkata doesn't. It follows you home in the rattle of tracks, the yellow flash of a taxi, the half-heard sales pitch from a television set. Tramline Tales Decoded lives somewhere in that afterglow, where ordinary things begin to look slightly more interesting and familiar ideas deserve a second look.</p>
+      <p><strong>Random Curly Tales</strong> takes the scenic route through stories, curiosities and unexpected connections. <strong>Dexter's Socio-Political Lab</strong> examines society, politics, power and public discourse. <strong>Campaign Crushers</strong> takes advertising campaigns apart to understand the thinking behind the work. <strong>Brand Positioning Debugged</strong> investigates how brands earn a place in the market and in people's minds. And <strong>Hot Takes</strong> keeps its own screening room for independent film, series and documentary criticism.</p>
+      <p>Five destinations, one editorial habit: look closer, separate evidence from interpretation, and follow an idea until it says something worth keeping.</p>
       <Heartbeat />
     </div>
   </section>
