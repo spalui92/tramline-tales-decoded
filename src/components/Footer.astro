@@ -24,7 +24,7 @@ const showArchiveCard = still.length < 4;
   <section class="wrap still" aria-labelledby="still-title">
     <div class="still-head">
       <h2 id="still-title">Still on the line</h2>
-      <a class="ulink mono" href={href('tales/')} data-cursor="link">All {pad(tales.length)} {tales.length === 1 ? 'tale' : 'tales'} &rarr;</a>
+      <a class="ulink mono" href={href('tales/')} data-cursor="link">All {pad(tales.length)} Random Curly Tales &rarr;</a>
     </div>
     <div class="still-grid">
       <Frame frame={sides[0]} class="still-side" widths={[300, 600]} sizes="(max-width: 860px) 50vw, 15vw" />
@@ -43,7 +43,7 @@ const showArchiveCard = still.length < 4;
             <li class="to-archive">
               <a href={href('tales/')} data-cursor="link">
                 <span class="mono no">The depot</span>
-                <span class="t">Next stop: the archive &rarr;</span>
+                <span class="t">Next stop: Random Curly Tales &rarr;</span>
                 <span class="mono tag">{pad(tales.length)} {tales.length === 1 ? 'tale' : 'tales'} so far</span>
               </a>
             </li>
