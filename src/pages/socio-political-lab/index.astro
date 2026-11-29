@@ -1,0 +1,39 @@
+---
+import Base from '../../layouts/Base.astro';
+import TaleList from '../../components/TaleList.astro';
+import ArchiveTabs from '../../components/ArchiveTabs.astro';
+import { socioPoliticalNotes, pad } from '../../lib/site';
+import '../../styles/socio-political.css';
+const entries = [...socioPoliticalNotes].reverse();
+---
+<Base page="archive" title="Dexter's Socio-Political Lab" description="Independent notes on society, politics, public discourse, power and culture. Evidence first, interpretation clearly marked." accent="#d66a50">
+  <div class="socio-lab">
+    <header class="socio-hero wrap">
+      <div class="socio-hero-copy">
+        <div class="eyebrow mono">Line 02 · The public square</div>
+        <h1 data-split>Society is never<br /><em>just background.</em></h1>
+        <p>Ideas travel. Institutions shape choices. Language frames what people notice, what they ignore and what they believe. This is a place to examine those forces without mistaking a loud opinion for a settled fact.</p>
+        <span class="socio-kicker mono">Context first. Evidence next. Argument with its working shown.</span>
+      </div>
+      <aside class="socio-stamp" aria-label="Editorial principles">
+        <span class="mono">DEXTER'S LAB</span>
+        <strong>Question<br />the frame.</strong>
+        <span class="mono">FIELD NOTES · 02</span>
+      </aside>
+    </header>
+    <section class="socio-method wrap" aria-label="How the lab works">
+      <article><span class="mono">A / Context</span><h2>What happened?</h2><p>Establish the timeline, actors, institutions and conditions before reaching for an explanation.</p></article>
+      <article><span class="mono">B / Evidence</span><h2>What can we verify?</h2><p>Separate documented facts, attributed claims and gaps that remain unresolved.</p></article>
+      <article><span class="mono">C / Interpretation</span><h2>What might it mean?</h2><p>Test competing readings, identify whose interests are involved and make the reasoning visible.</p></article>
+    </section>
+    <section class="socio-current wrap" aria-labelledby="socio-current-title">
+      <div class="socio-current-head">
+        <div><span class="eyebrow mono">The working notebook</span><h2 id="socio-current-title">Questions worth <em>staying with.</em></h2></div>
+        <span class="mono socio-count">{pad(entries.length)} {entries.length === 1 ? 'note' : 'notes'} published</span>
+      </div>
+      <ArchiveTabs active="socio" />
+      {entries.length > 0 ? <TaleList items={entries} /> : <div class="socio-empty"><span class="mono">THE FIRST INVESTIGATION · PENDING</span><p>The lab is open. The first question is still being framed, and it will be published when the evidence is ready to carry the argument.</p></div>}
+    </section>
+    <footer class="socio-foot wrap"><p>Independent analysis, not party advocacy. Facts, interpretation and opinion will be kept distinct. Uncertainty will be named, not dressed up as certainty.</p></footer>
+  </div>
+</Base>
