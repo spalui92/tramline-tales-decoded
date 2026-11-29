@@ -35,28 +35,33 @@ export type Block =
   | { t: 'post'; items: { line: string; gloss: string }[] }
   | { t: 'img'; caption: string; src: string; image: ImageMetadata };
 
-// The site has four lines. Set `kind:` in an article's header to choose one;
+// The editorial lines are configured here. Set `kind:` in an article's header to choose one;
 // leave it out and the article is a tale, exactly as before.
-export type Kind = 'tale' | 'depot' | 'positioning' | 'cinema';
-export const KINDS: Kind[] = ['tale', 'depot', 'positioning', 'cinema'];
+export type Kind = 'tale' | 'socio' | 'depot' | 'positioning' | 'cinema';
+export const KINDS: Kind[] = ['tale', 'socio', 'depot', 'positioning', 'cinema'];
 export const SECTIONS: Record<Kind, {
   dir: string; label: string; short: string; singular: string; defaultColour: string;
   blurb: string; hail: string; first: string; empty: string;
 }> = {
   tale: {
-    dir: 'tales', label: 'Tales', short: 'Tales', singular: 'Tale', defaultColour: '',
-    blurb: 'Essays on marketing, brands and media. The main line.',
-    hail: 'Hail the next tale', first: 'Back to the first tale', empty: 'The first tale is being typed.',
+    dir: 'tales', label: 'Random Curly Tales', short: 'Curly Tales', singular: 'Curly Tale', defaultColour: '',
+    blurb: 'Unexpected essays, curious detours and stories about brands, media, culture and the things hiding in plain sight.',
+    hail: 'Hail the next tale', first: 'Back to the first tale', empty: 'The first curly tale is being typed.',
+  },
+  socio: {
+    dir: 'socio-political-lab', label: "Dexter's Socio-Political Lab", short: "Dexter's Lab", singular: 'Lab Note', defaultColour: 'sindoor',
+    blurb: 'Independent explorations of society, politics, public discourse, power and the cultural forces shaping everyday life.',
+    hail: 'Open the next investigation', first: 'Back to the first investigation', empty: 'The first investigation is being assembled.',
   },
   depot: {
-    dir: 'depot', label: 'Depot Files', short: 'Depot', singular: 'Depot File', defaultColour: 'taxi',
-    blurb: 'Campaign teardowns. Where a tram is taken apart to see how it runs.',
-    hail: 'Open the next file', first: 'Back to the first file', empty: 'The first depot file is being opened up.',
+    dir: 'depot', label: 'Campaign Crushers', short: 'Campaigns', singular: 'Campaign Breakdown', defaultColour: 'taxi',
+    blurb: 'Campaign teardowns: the idea, audience, execution and strategy behind work that makes people stop and look.',
+    hail: 'Open the next breakdown', first: 'Back to the first breakdown', empty: 'The first campaign is waiting to be taken apart.',
   },
   positioning: {
-    dir: 'positioning', label: 'Brand Positioning Lab', short: 'Brand Lab', singular: 'Positioning Study', defaultColour: 'ganga',
-    blurb: 'Independent brand-positioning exercises, from market context and competitor choices to consumer insight and a defensible place in the market.',
-    hail: 'Open the next study', first: 'Back to the first study', empty: 'The first brand is waiting to be selected.',
+    dir: 'positioning', label: 'Brand Positioning Debugged', short: 'Positioning', singular: 'Positioning Study', defaultColour: 'ganga',
+    blurb: 'Independent brand-positioning studies, from market context and competitor choices to consumer insight and a defensible place in the market.',
+    hail: 'Open the next study', first: 'Back to the first study', empty: 'The first brand is waiting to be debugged.',
   },
   cinema: {
     dir: 'hot-takes', label: 'Hot Takes', short: 'Hot Takes', singular: 'Take', defaultColour: 'alta',
@@ -175,7 +180,7 @@ const parsed = Object.entries(rawArticles).map(([file, text]) => parse(file, tex
 parsed.sort((a, b) => (a.date + a.slug).localeCompare(b.date + b.slug));
 
 /** Oldest first within each line. Tale No. 1, Depot File No. 1 and Notice No. 1 each start their own count. */
-const counters: Record<Kind, number> = { tale: 0, depot: 0, positioning: 0, cinema: 0 };
+const counters: Record<Kind, number> = { tale: 0, socio: 0, depot: 0, positioning: 0, cinema: 0 };
 const everything: Tale[] = parsed.map((a) => {
   const sec = SECTIONS[a.kind];
   const i = counters[a.kind]++;
@@ -194,6 +199,7 @@ export const piecesNewestFirst: Tale[] = [...everything].reverse();
 /** One line at a time, oldest first. */
 export const byKind = (k: Kind): Tale[] => everything.filter((p) => p.kind === k);
 export const tales: Tale[] = byKind('tale');
+export const socioPoliticalNotes: Tale[] = byKind('socio');
 export const depotFiles: Tale[] = byKind('depot');
 export const positioningStudies: Tale[] = byKind('positioning');
 export const cinemaNotes: Tale[] = byKind('cinema');
