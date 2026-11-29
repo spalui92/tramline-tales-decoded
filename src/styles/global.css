@@ -92,7 +92,7 @@ html.js [data-draw] path, html.js [data-draw] line { stroke-dasharray: 1; stroke
 }
 .site-header.is-hidden { transform: translateY(-100%); }
 .has-wire .site-header.is-hidden { transform: translateY(calc(-100% - 30px)); } /* clears its own backdrop too, which reaches up behind the wire */
-.site-header::before { content: ''; position: absolute; inset: 0; z-index: -1; background: rgba(12, 11, 9, 0.86); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); opacity: 0; transition: opacity 0.4s; }
+.site-header::before { content: ''; position: absolute; inset: 7px var(--gutter); z-index: -1; background: rgba(12, 11, 9, 0.88); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border: 1px solid var(--line); border-radius: 14px; opacity: 0; transition: opacity 0.4s; }
 .site-header.is-solid { mix-blend-mode: normal; color: var(--paper); }
 .site-header.is-solid::before { opacity: 1; }
 .brand { display: flex; align-items: center; gap: 10px; line-height: 1; }
