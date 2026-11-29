@@ -44,22 +44,22 @@ export const SECTIONS: Record<Kind, {
   blurb: string; hail: string; first: string; empty: string;
 }> = {
   tale: {
-    dir: 'tales', label: 'Random Curly Tales', short: 'Curly Tales', singular: 'Curly Tale', defaultColour: '',
+    dir: 'tales', label: 'Random Curly Tails', short: 'Random Curly Tails', singular: 'Curly Tail', defaultColour: '',
     blurb: 'Unexpected essays, curious detours and stories about brands, media, culture and the things hiding in plain sight.',
-    hail: 'Hail the next tale', first: 'Back to the first tale', empty: 'The first curly tale is being typed.',
+    hail: 'Hail the next tale', first: 'Back to the first tale', empty: 'The first curly tail is being typed.',
   },
   socio: {
-    dir: 'socio-political-lab', label: "Dexter's Socio-Political Lab", short: "Dexter's Lab", singular: 'Lab Note', defaultColour: 'sindoor',
+    dir: 'socio-political-lab', label: "Dexter's Socio-Political Lab", short: "Dexter's Socio-Political Lab", singular: 'Lab Note', defaultColour: 'sindoor',
     blurb: 'Independent explorations of society, politics, public discourse, power and the cultural forces shaping everyday life.',
     hail: 'Open the next investigation', first: 'Back to the first investigation', empty: 'The first investigation is being assembled.',
   },
   depot: {
-    dir: 'depot', label: 'Campaign Crushers', short: 'Campaigns', singular: 'Campaign Breakdown', defaultColour: 'taxi',
+    dir: 'depot', label: 'Campaign Crushers', short: 'Campaign Crushers', singular: 'Campaign Breakdown', defaultColour: 'taxi',
     blurb: 'Campaign teardowns: the idea, audience, execution and strategy behind work that makes people stop and look.',
     hail: 'Open the next breakdown', first: 'Back to the first breakdown', empty: 'The first campaign is waiting to be taken apart.',
   },
   positioning: {
-    dir: 'positioning', label: 'Brand Positioning Debugged', short: 'Positioning', singular: 'Positioning Study', defaultColour: 'ganga',
+    dir: 'positioning', label: 'Brand Positioning Decoded', short: 'Brand Positioning Decoded', singular: 'Positioning Study', defaultColour: 'ganga',
     blurb: 'Independent brand-positioning studies, from market context and competitor choices to consumer insight and a defensible place in the market.',
     hail: 'Open the next study', first: 'Back to the first study', empty: 'The first brand is waiting to be debugged.',
   },
