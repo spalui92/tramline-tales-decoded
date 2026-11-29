@@ -103,7 +103,7 @@
 }
 .hero .cta-label::after {
   content: ''; position: absolute; left: 0; top: 50%; width: 3px; height: 18px;
-  transform: translateY(-50%); border-radius: 1px; background: #b74735;
+  transform: translateY(-50%); border-radius: 1px; background: #641c2b;
 }
 .hero .cta-arrow {
   position: relative; z-index: 1; display: inline-block; flex: 0 0 auto; font-family: var(--f-mono);
