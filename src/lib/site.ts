@@ -44,9 +44,9 @@ export const SECTIONS: Record<Kind, {
   blurb: string; hail: string; first: string; empty: string;
 }> = {
   tale: {
-    dir: 'tales', label: 'Random Curly Tails', short: 'Random Curly Tails', singular: 'Curly Tail', defaultColour: '',
+    dir: 'tales', label: 'Random Curly Tales', short: 'Random Curly Tales', singular: 'Curly Tale', defaultColour: '',
     blurb: 'Unexpected essays, curious detours and stories about brands, media, culture and the things hiding in plain sight.',
-    hail: 'Hail the next tale', first: 'Back to the first tale', empty: 'The first curly tail is being typed.',
+    hail: 'Hail the next tale', first: 'Back to the first tale', empty: 'The first curly tale is being typed.',
   },
   socio: {
     dir: 'socio-political-lab', label: "Dexter's Socio-Political Lab", short: "Dexter's Socio-Political Lab", singular: 'Lab Note', defaultColour: 'sindoor',
