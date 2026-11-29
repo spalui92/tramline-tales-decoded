@@ -8,7 +8,7 @@ import StudioCut from '../components/StudioCut.astro';
 import Icon from '../components/Icon.astro';
 import Clip from '../components/Clip.astro';
 import { Image } from 'astro:assets';
-import { cfg, tales, newestFirst, piecesNewestFirst, SECTIONS, socioPoliticalNotes, depotFiles, positioningStudies, cinemaNotes, href, absolute, shortDate, pad } from '../lib/site';
+import { cfg, tales, newestFirst, piecesNewestFirst, SECTIONS, socioPoliticalNotes, depotFiles, positioningStudies, href, absolute, shortDate, pad } from '../lib/site';
 import { windows } from '../lib/kolkata';
 import '../styles/hero.css';
 
@@ -20,7 +20,6 @@ const latestWord = latest.kind === 'tale' ? 'tale' : latest.kind === 'socio' ? '
 const latestSocio = socioPoliticalNotes[socioPoliticalNotes.length - 1];
 const latestDepot = depotFiles[depotFiles.length - 1];
 const latestStudy = positioningStudies[positioningStudies.length - 1];
-const latestCinema = cinemaNotes[cinemaNotes.length - 1];
 // Random Curly Tales stays a clean archive of its own; Hot Takes has a separate studio-floor feature below.
 const recent = newestFirst.slice(0, 3);
 const latestTale = newestFirst[0];
