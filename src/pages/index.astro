@@ -20,19 +20,18 @@ const latestWord = latest.kind === 'tale' ? 'tale' : latest.kind === 'socio' ? '
 const latestSocio = socioPoliticalNotes[socioPoliticalNotes.length - 1];
 const latestDepot = depotFiles[depotFiles.length - 1];
 const latestStudy = positioningStudies[positioningStudies.length - 1];
+const latestTale = newestFirst[0];
 // "Also running" is a date-led feed, not a ranking of editorial lines.
 // Each line contributes its latest published piece; the cards are then sorted newest first.
 const alsoRunning = [
-  latestTale && { piece: latestTale, kind: 'tale', label: 'RANDOM<br />CURLY TALES', category: 'THE MAIN LINE', description: latestTale.slug === '2026-11-28' ? 'Who owns the RF monogram?' : 'Unexpected stories, cultural curiosities and ideas that take the scenic route.' },
-  latestSocio && { piece: latestSocio, kind: 'socio', label: "DEXTER'S<br />LAB", category: 'SOCIETY · POLITICS · CULTURE', description: 'Ideas, power and public life, examined beyond the headlines.' },
-  latestDepot && { piece: latestDepot, kind: 'depot', label: 'CAMPAIGN<br />CRUSHERS', category: 'THE CAMPAIGN WORKSHOP', description: 'The idea, audience and strategy behind work that makes people stop and look.' },
-  latestStudy && { piece: latestStudy, kind: 'positioning', label: 'BRAND<br />POSITIONING', category: 'THE POSITIONING WORKBENCH', description: 'Market context, competitor choices, consumer insight and the position a brand can credibly own.' },
+  latestTale && { piece: latestTale, kind: 'tale', label: 'RANDOM CURLY TALES', category: 'THE MAIN LINE', description: latestTale.slug === '2026-11-28' ? 'Who owns the RF monogram?' : 'Unexpected stories, cultural curiosities and ideas that take the scenic route.' },
+  latestSocio && { piece: latestSocio, kind: 'socio', label: "DEXTER'S LAB", category: 'SOCIETY · POLITICS · CULTURE', description: 'Ideas, power and public life, examined beyond the headlines.' },
+  latestDepot && { piece: latestDepot, kind: 'depot', label: 'CAMPAIGN CRUSHERS', category: 'THE CAMPAIGN WORKSHOP', description: 'The idea, audience and strategy behind work that makes people stop and look.' },
+  latestStudy && { piece: latestStudy, kind: 'positioning', label: 'BRAND POSITIONING', category: 'THE POSITIONING WORKBENCH', description: 'Market context, competitor choices, consumer insight and the position a brand can credibly own.' },
 ].filter((item): item is NonNullable<typeof item> => Boolean(item))
  .sort((a, b) => b.piece.date.localeCompare(a.piece.date) || b.piece.slug.localeCompare(a.piece.slug));
 // Random Curly Tales stays a clean archive of its own; Hot Takes has a separate studio-floor feature below.
 const recent = newestFirst.slice(0, 3);
-const latestTale = newestFirst[0];
-
 const jsonld = {
   '@context': 'https://schema.org', '@type': 'Blog', name: cfg.name, description: cfg.description,
   url: absolute(), author: { '@type': 'Person', name: cfg.author },
@@ -118,7 +117,7 @@ const jsonld = {
       <div class="ticket-stack">
         {alsoRunning.map(({ piece, label, category, description, kind }) => (
           <a class={`route-ticket ticket-${kind}`} href={href(piece.path)} data-cursor="Read" data-wipe={piece.colour} data-wipe-to={piece.title}>
-            <span class="ticket-stub"><strong>{pad(piece.no)}</strong><span class="mono" set:html={label}></span></span>
+            <span class="ticket-stub"><strong>{pad(piece.no)}</strong><span class="mono">{label}</span></span>
             <span class="ticket-body"><span class="mono ticket-category">{category}</span><span class="ticket-title">{piece.title}</span><span class="ticket-description">{description}</span><span class="mono ticket-category">{shortDate(piece.date)}</span></span>
             <span class="ticket-arrow" aria-hidden="true">↗</span>
           </a>
