@@ -90,15 +90,15 @@
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center;
   gap: 24px; width: clamp(210px, 18vw, 250px); min-height: 48px;
   box-sizing: border-box; padding: 10px 30px 10px 18px; margin-top: 2px;
-  color: var(--placard-ink); background: var(--placard);
+  color: var(--placard-ink); background: #0d0a07;
   clip-path: polygon(0 0, 88% 0, 100% 50%, 88% 100%, 0 100%);
   text-decoration: none; filter: drop-shadow(0 3px 5px rgba(0,0,0,.32));
   transition: transform .22s ease, filter .22s ease;
 }
 .hero .cta::before {
-  content: ''; position: absolute; z-index: 0; inset: 0;
-  border: 3px solid #0d0a07;
-  clip-path: polygon(0 0, 88% 0, 100% 50%, 88% 100%, 0 100%);
+  content: ''; position: absolute; z-index: 0; inset: 3px;
+  background: var(--placard);
+  clip-path: polygon(0 0, 87.5% 0, 100% 50%, 87.5% 100%, 0 100%);
   pointer-events: none;
 }
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
