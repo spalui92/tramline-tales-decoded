@@ -96,18 +96,18 @@
   transition: transform .22s ease, filter .22s ease;
 }
 .hero .cta::before {
-  content: ''; position: absolute; z-index: -1; inset: 4px 7px 4px 4px;
-  border: 1px solid rgba(33,24,15,.65);
+  content: ''; position: absolute; z-index: 0; inset: 0;
+  border: 3px solid #0d0a07;
   clip-path: polygon(0 0, 88% 0, 100% 50%, 88% 100%, 0 100%);
   pointer-events: none;
 }
-.hero .cta-copy { display: block; min-width: 0; }
+.hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
 .hero .cta-label {
   font-family: var(--f-mono); font-size: clamp(.68rem, .78vw, .78rem);
   font-weight: 700; line-height: 1.2; letter-spacing: .11em; text-transform: uppercase; white-space: nowrap;
 }
 .hero .cta-arrow {
-  display: inline-block; flex: 0 0 auto; font-family: var(--f-mono);
+  position: relative; z-index: 1; display: inline-block; flex: 0 0 auto; font-family: var(--f-mono);
   font-size: 1.25rem; line-height: 1; transition: transform .22s ease;
 }
 .hero .cta:hover, .hero .cta:focus-visible {
