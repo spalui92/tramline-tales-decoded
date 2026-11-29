@@ -84,10 +84,54 @@
 .hero .pull--ed cite::before { content: ''; width: 22px; height: 1px; background: currentColor; }
 
 
-.hero .cta { display: inline-flex; align-items: center; gap: 12px; padding: clamp(9px, 1.2vh, 12px) clamp(16px, 1.7vw, 24px);
-  font-family: var(--f-mono); font-size: clamp(.68rem, .82vw, .8rem); letter-spacing: .14em; text-transform: uppercase; color: var(--amber);
-  border: 1px solid rgba(217,164,65,.85); background: rgba(8,5,2,.35); transition: background .2s, color .2s, gap .2s; }
-.hero .cta:hover, .hero .cta:focus-visible { background: var(--amber); color: #0d0a07; gap: 16px; }
+/* Departure placard: a small, tactile sign rather than a conventional rectangular button. */
+.hero .cta {
+  --placard: #d9a441; --placard-ink: #21180f;
+  position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between;
+  gap: clamp(22px, 3vw, 42px); min-width: clamp(260px, 24vw, 340px);
+  box-sizing: border-box; padding: 13px 15px 13px 23px; margin-top: 2px;
+  color: var(--placard-ink); background: var(--placard);
+  clip-path: polygon(0 0, 82% 0, 100% 50%, 82% 100%, 0 100%);
+  text-decoration: none; filter: drop-shadow(0 5px 8px rgba(0,0,0,.42));
+  transition: transform .24s ease, filter .24s ease;
+}
+.hero .cta::before {
+  content: ''; position: absolute; z-index: -1; inset: 5px 8px 5px 5px;
+  border: 1px solid rgba(33,24,15,.78);
+  clip-path: polygon(0 0, 82% 0, 100% 50%, 82% 100%, 0 100%);
+  pointer-events: none;
+}
+.hero .cta-copy { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.hero .cta-kicker {
+  font-family: var(--f-mono); font-size: .55rem; font-weight: 600; line-height: 1.2;
+  letter-spacing: .2em; text-transform: uppercase; opacity: .72;
+}
+.hero .cta-label {
+  font-family: var(--f-mono); font-size: clamp(.72rem, .9vw, .86rem);
+  font-weight: 700; line-height: 1.25; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap;
+}
+.hero .cta-arrow {
+  display: grid; place-items: center; flex: 0 0 37px; width: 37px; height: 37px;
+  border: 1px solid rgba(33,24,15,.68); border-radius: 50%;
+  font-family: var(--f-mono); font-size: 1.35rem; line-height: 1;
+  transition: transform .24s ease, background .24s ease;
+}
+.hero .cta-arrow span { transform: translateY(-1px); }
+.hero .cta:hover, .hero .cta:focus-visible {
+  transform: translateY(-3px); filter: drop-shadow(0 9px 12px rgba(0,0,0,.5));
+  outline: none;
+}
+.hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow {
+  transform: translateX(5px); background: rgba(33,24,15,.1);
+}
+.hero .cta:focus-visible { outline: 2px solid var(--parch); outline-offset: 5px; }
+@media (max-width: 760px) {
+  .hero .cta { min-width: min(100%, 310px); gap: 20px; padding: 12px 12px 12px 19px; }
+  .hero .cta-label { font-size: .72rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero .cta, .hero .cta-arrow { transition: none; }
+}
 
 /* a torn parchment edge along the bottom */
 .hero .torn { position: absolute; left: 0; right: 0; bottom: -1px; height: clamp(40px, 7vh, 74px); z-index: 3; pointer-events: none;
