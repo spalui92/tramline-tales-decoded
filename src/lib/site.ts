@@ -29,6 +29,7 @@ const ROTATION = ['sindoor', 'tram', 'taxi', 'chai', 'ganga', 'alta'];
 export type Block =
   | { t: 'p'; x: string }
   | { t: 'h'; x: string }
+  | { t: 'sub'; x: string }
   | { t: 'quote'; line: string; gloss: string }
   | { t: 'list'; items: { mark: string; x: string }[] }
   | { t: 'post'; items: { line: string; gloss: string }[] }
@@ -122,6 +123,7 @@ function parse(file: string, text: string) {
       continue;
     }
     words += chunk.split(' ').length;
+    if (chunk.startsWith('### ')) { blocks.push({ t: 'sub', x: chunk.slice(4).trim() }); continue; }
     if (chunk.startsWith('## ')) { blocks.push({ t: 'h', x: chunk.slice(3).trim() }); continue; }
     // ॥ "A line someone said." Its meaning, in English.
     const q = chunk.match(/^॥\s*(.*)$/);
