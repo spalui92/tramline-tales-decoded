@@ -72,13 +72,19 @@ const jsonld = {
         if (b.t === 'p') return <p>{b.x}</p>;
         if (b.t === 'h') return <h2><span class="sec">§ {pad(++section)}</span> {b.x}</h2>;
         if (b.t === 'sub') return <h3 class="subhead">{b.x}</h3>;
-        if (b.t === 'quote') return (
-          <blockquote class="said" data-reveal>
-            <span class="dd" aria-hidden="true">॥</span>
-            <span class="line">{b.line}</span>
-            {b.gloss && <span class="gloss">{b.gloss}</span>}
-          </blockquote>
-        );
+        if (b.t === 'quote') {
+          const attribution = b.gloss.split(' · ');
+          const speaker = attribution.length > 2 ? attribution.slice(0, 2).join(' · ') : '';
+          const source = attribution.length > 2 ? attribution.slice(2).join(' · ') : b.gloss;
+          return (
+            <blockquote class="said" data-reveal>
+              <span class="dd" aria-hidden="true">॥</span>
+              <span class="line">{b.line}</span>
+              {speaker && <span class="speaker">{speaker}</span>}
+              {source && <span class="source">{source}</span>}
+            </blockquote>
+          );
+        }
         if (b.t === 'post') return (
           <div class="signpost" data-reveal>
             <span class="sp-pole" aria-hidden="true"></span>
