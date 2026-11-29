@@ -88,47 +88,16 @@
 .hero .cta {
   --placard: #d9a441; --placard-ink: #21180f;
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between;
-  gap: 14px; width: clamp(188px, 16vw, 215px); min-height: 46px;
-  box-sizing: border-box; padding: 8px 12px 8px 14px; margin-top: 2px;
+  gap: 14px; width: clamp(188px, 16vw, 215px); min-height: 38px;
+  box-sizing: border-box; padding: 5px 12px 5px 14px; margin-top: 2px;
   color: var(--placard-ink); background: var(--placard);
   border: 1px solid rgba(239,211,158,.9); border-radius: 3px;
   text-decoration: none; box-shadow: 0 2px 10px rgba(0,0,0,.2);
   transition: transform .22s ease, box-shadow .22s ease;
 }
-.hero .cta::before {
-  content: ''; position: absolute; z-index: 2; inset: -3px; padding: 2px;
-  border-radius: 5px; pointer-events: none;
-  background: conic-gradient(from -90deg,
-    transparent 0deg 292deg,
-    rgba(226,190,125,.10) 302deg,
-    rgba(255,239,204,.62) 315deg,
-    rgba(255,247,225,1) 326deg,
-    rgba(226,190,125,.58) 337deg,
-    transparent 350deg 360deg);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor; mask-composite: exclude;
-  filter: blur(1.05px) drop-shadow(0 0 3px rgba(226,190,125,.24));
-  animation: cta-orbit 5.8s linear infinite;
-}
-.hero .cta::after {
-  content: ''; position: absolute; z-index: 3; inset: -3px; padding: 2.5px;
-  border-radius: 5px; pointer-events: none;
-  background: conic-gradient(from -90deg,
-    transparent 0deg 316deg,
-    rgba(77,42,122,.18) 322deg,
-    rgba(105,62,166,.72) 331deg,
-    rgba(190,153,255,1) 339deg,
-    rgba(125,79,190,.92) 347deg,
-    rgba(77,42,122,.16) 354deg,
-    transparent 360deg);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor; mask-composite: exclude;
-  filter: blur(.8px) drop-shadow(0 0 5px rgba(143,99,211,.62));
-  animation: cta-orbit 3.9s linear infinite;
-}
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
 .hero .cta-label {
-  position: relative; display: inline-block; padding-bottom: 7px;
+  position: relative; display: inline-block; padding-bottom: 5px;
   font-family: var(--f-mono); font-size: clamp(.76rem, .88vw, .88rem);
   font-weight: 700; line-height: 1.2; letter-spacing: .085em; text-transform: uppercase; white-space: nowrap;
 }
@@ -148,7 +117,7 @@
 .hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translateX(4px); }
 .hero .cta:focus-visible { outline: 2px solid var(--parch); outline-offset: 5px; }
 @media (max-width: 760px) {
-  .hero .cta { width: 176px; min-height: 40px; gap: 10px; padding: 7px 10px 7px 12px; }
+  .hero .cta { width: 176px; min-height: 36px; gap: 10px; padding: 5px 10px 5px 12px; }
   .hero .cta-label { font-size: .68rem; letter-spacing: .075em; }
   .hero .cta-arrow { font-size: 1.05rem; }
 }
