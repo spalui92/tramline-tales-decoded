@@ -110,6 +110,22 @@
   filter: blur(1.05px) drop-shadow(0 0 3px rgba(226,190,125,.24));
   animation: cta-orbit 5.8s linear infinite;
 }
+.hero .cta::after {
+  content: ''; position: absolute; z-index: 3; inset: -3px; padding: 2.5px;
+  border-radius: 5px; pointer-events: none;
+  background: conic-gradient(from -90deg,
+    transparent 0deg 316deg,
+    rgba(77,42,122,.18) 322deg,
+    rgba(105,62,166,.72) 331deg,
+    rgba(190,153,255,1) 339deg,
+    rgba(125,79,190,.92) 347deg,
+    rgba(77,42,122,.16) 354deg,
+    transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  filter: blur(.8px) drop-shadow(0 0 5px rgba(143,99,211,.62));
+  animation: cta-orbit 3.9s linear infinite;
+}
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
 .hero .cta-label {
   position: relative; display: inline-block; padding-bottom: 7px;
