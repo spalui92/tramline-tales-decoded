@@ -64,7 +64,7 @@
   .site-header .nav.open { max-height: min(520px, calc(100dvh - var(--header-h))); overflow-y: auto; }
 }
 
-/* Tramline Tales wordmark: worn typewriter ink with restrained, irregular drips. */
+/* Tramline Tales wordmark: preserve the existing masthead; refine only its ink treatment. */
 .site-header .brand-text strong {
   position: relative;
   display: inline-block;
@@ -81,7 +81,7 @@
   -webkit-font-smoothing: antialiased;
 }
 
-/* Fine ink runs: hairline trails with restrained pin-drop splatter. */
+/* Dense, delicate ink filaments: many independent hairlines, not a filled fringe. */
 .site-header .brand-text strong::after {
   content: "";
   position: absolute;
@@ -89,16 +89,16 @@
   left: 0;
   right: 0;
   bottom: -8px;
-  height: 12px;
+  height: 15px;
   pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 24' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23b9aa8d' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M42 0 C42 3 41 7 42 12' stroke-width='.65'/%3E%3Cpath d='M43 12 C43 14 42.5 15 42 16' stroke-width='.45'/%3E%3Cpath d='M168 0 C168 2 167 5 167 8 C167 10 166 11 166 12' stroke-width='.55'/%3E%3Cpath d='M287 0 C287 4 288 8 287 13 C287 15 286 17 286 18' stroke-width='.7'/%3E%3Cpath d='M288 13 C289 15 289 16 288 17' stroke-width='.4'/%3E%3Cpath d='M418 0 C418 3 417 6 418 10' stroke-width='.55'/%3E%3Cpath d='M535 0 C535 3 534 7 534 11 C534 13 533 14 533 15' stroke-width='.65'/%3E%3Cpath d='M650 0 C650 2 649 4 649 7' stroke-width='.5'/%3E%3C/g%3E%3Cg fill='%23b9aa8d'%3E%3Cellipse cx='42' cy='17.5' rx='.65' ry='1.15'/%3E%3Cellipse cx='166' cy='13.5' rx='.55' ry='.9'/%3E%3Cellipse cx='286' cy='19.5' rx='.7' ry='1.25'/%3E%3Cellipse cx='418' cy='11.5' rx='.55' ry='.85'/%3E%3Cellipse cx='533' cy='16.5' rx='.65' ry='1.1'/%3E%3Ccircle cx='92' cy='5' r='.55'/%3E%3Ccircle cx='226' cy='8' r='.45'/%3E%3Ccircle cx='360' cy='4' r='.5'/%3E%3Ccircle cx='475' cy='7' r='.45'/%3E%3Ccircle cx='608' cy='4' r='.5'/%3E%3C/g%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 36' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23b9aa8d' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 0 C18 3 17 6 18 9' stroke-width='1.25'/%3E%3Cpath d='M31 0 C31 2 30 4 30 6' stroke-width='1.1'/%3E%3Cpath d='M47 0 C47 4 46 8 47 12' stroke-width='1.3'/%3E%3Cpath d='M61 0 C61 2 62 4 61 7' stroke-width='1.1'/%3E%3Cpath d='M79 0 C79 3 78 7 78 10 C78 12 77 13 77 15' stroke-width='1.35'/%3E%3Cpath d='M91 0 C91 2 90 4 90 6' stroke-width='1.1'/%3E%3Cpath d='M108 0 C108 3 109 6 108 9' stroke-width='1.2'/%3E%3Cpath d='M126 0 C126 2 125 4 125 7' stroke-width='1.1'/%3E%3Cpath d='M143 0 C143 4 142 8 143 13 C143 15 142 17 142 19' stroke-width='1.35'/%3E%3Cpath d='M158 0 C158 2 157 4 157 6' stroke-width='1.1'/%3E%3Cpath d='M177 0 C177 3 178 6 177 10' stroke-width='1.2'/%3E%3Cpath d='M193 0 C193 2 192 4 192 7' stroke-width='1.1'/%3E%3Cpath d='M211 0 C211 4 210 8 211 12 C211 14 210 16 210 18' stroke-width='1.35'/%3E%3Cpath d='M226 0 C226 2 225 4 225 6' stroke-width='1.1'/%3E%3Cpath d='M244 0 C244 3 245 6 244 9' stroke-width='1.2'/%3E%3Cpath d='M260 0 C260 2 259 4 259 7' stroke-width='1.1'/%3E%3Cpath d='M278 0 C278 4 277 8 278 13 C278 16 277 19 277 22' stroke-width='1.4'/%3E%3Cpath d='M294 0 C294 2 293 4 293 6' stroke-width='1.1'/%3E%3Cpath d='M312 0 C312 3 313 6 312 10' stroke-width='1.2'/%3E%3Cpath d='M329 0 C329 2 328 4 328 7' stroke-width='1.1'/%3E%3Cpath d='M347 0 C347 4 346 8 347 12' stroke-width='1.3'/%3E%3Cpath d='M363 0 C363 2 362 4 362 6' stroke-width='1.1'/%3E%3Cpath d='M381 0 C381 3 382 7 381 11 C381 13 380 15 380 17' stroke-width='1.35'/%3E%3Cpath d='M397 0 C397 2 396 4 396 7' stroke-width='1.1'/%3E%3Cpath d='M415 0 C415 3 416 6 415 9' stroke-width='1.2'/%3E%3Cpath d='M432 0 C432 2 431 4 431 6' stroke-width='1.1'/%3E%3Cpath d='M450 0 C450 4 449 8 450 13 C450 15 449 17 449 19' stroke-width='1.35'/%3E%3Cpath d='M466 0 C466 2 465 4 465 7' stroke-width='1.1'/%3E%3Cpath d='M484 0 C484 3 485 6 484 10' stroke-width='1.2'/%3E%3Cpath d='M501 0 C501 2 500 4 500 7' stroke-width='1.1'/%3E%3Cpath d='M519 0 C519 4 518 8 519 12 C519 14 518 16 518 18' stroke-width='1.35'/%3E%3Cpath d='M535 0 C535 2 534 4 534 6' stroke-width='1.1'/%3E%3Cpath d='M553 0 C553 3 554 6 553 9' stroke-width='1.2'/%3E%3Cpath d='M570 0 C570 2 569 4 569 7' stroke-width='1.1'/%3E%3Cpath d='M588 0 C588 4 587 8 588 13 C588 16 587 19 587 22' stroke-width='1.4'/%3E%3Cpath d='M604 0 C604 2 603 4 603 6' stroke-width='1.1'/%3E%3Cpath d='M622 0 C622 3 623 6 622 10' stroke-width='1.2'/%3E%3Cpath d='M639 0 C639 2 638 4 638 7' stroke-width='1.1'/%3E%3Cpath d='M657 0 C657 4 656 8 657 12' stroke-width='1.3'/%3E%3Cpath d='M674 0 C674 2 673 4 673 6' stroke-width='1.1'/%3E%3Cpath d='M118 0 C117 5 119 8 118 12' stroke-width='.9'/%3E%3Cpath d='M237 0 C236 4 238 7 237 11' stroke-width='.9'/%3E%3Cpath d='M334 0 C333 5 335 8 334 12' stroke-width='.9'/%3E%3Cpath d='M488 0 C487 4 489 7 488 11' stroke-width='.9'/%3E%3Cpath d='M612 0 C611 5 613 8 612 12' stroke-width='.9'/%3E%3C/g%3E%3Cg fill='%23b9aa8d'%3E%3Ccircle cx='77' cy='16.5' r='.85'/%3E%3Ccircle cx='142' cy='20.5' r='.8'/%3E%3Ccircle cx='210' cy='19.5' r='.8'/%3E%3Ccircle cx='277' cy='23.5' r='.9'/%3E%3Ccircle cx='380' cy='18.5' r='.8'/%3E%3Ccircle cx='449' cy='20.5' r='.8'/%3E%3Ccircle cx='518' cy='19.5' r='.8'/%3E%3Ccircle cx='587' cy='23.5' r='.9'/%3E%3Ccircle cx='18' cy='10.5' r='.55'/%3E%3Ccircle cx='108' cy='10.5' r='.5'/%3E%3Ccircle cx='177' cy='11.5' r='.5'/%3E%3Ccircle cx='244' cy='10.5' r='.5'/%3E%3Ccircle cx='312' cy='11.5' r='.5'/%3E%3Ccircle cx='415' cy='10.5' r='.5'/%3E%3Ccircle cx='484' cy='11.5' r='.5'/%3E%3Ccircle cx='553' cy='10.5' r='.5'/%3E%3Ccircle cx='622' cy='11.5' r='.5'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-size: 100% 100%;
-  opacity: .82;
-  filter: drop-shadow(0 .4px .5px rgba(0, 0, 0, .2));
+  opacity: .78;
+  filter: drop-shadow(0 .35px .45px rgba(0, 0, 0, .2));
 }
 
-/* A few near-microscopic ink flecks, not a continuous dotted fringe. */
+/* Barely-there ink dust around selected trails; the tagline remains untouched. */
 .site-header .brand-text strong::before {
   content: "";
   position: absolute;
@@ -109,9 +109,10 @@
   height: 8px;
   pointer-events: none;
   background:
-    radial-gradient(circle at 13% 24%, currentColor 0 .35px, transparent .65px),
-    radial-gradient(circle at 34% 78%, currentColor 0 .3px, transparent .6px),
-    radial-gradient(circle at 62% 18%, currentColor 0 .35px, transparent .65px),
-    radial-gradient(circle at 84% 66%, currentColor 0 .3px, transparent .6px);
-  opacity: .55;
+    radial-gradient(circle at 11% 34%, currentColor 0 .3px, transparent .6px),
+    radial-gradient(circle at 29% 78%, currentColor 0 .3px, transparent .6px),
+    radial-gradient(circle at 48% 22%, currentColor 0 .3px, transparent .6px),
+    radial-gradient(circle at 68% 68%, currentColor 0 .3px, transparent .6px),
+    radial-gradient(circle at 87% 30%, currentColor 0 .3px, transparent .6px);
+  opacity: .42;
 }
