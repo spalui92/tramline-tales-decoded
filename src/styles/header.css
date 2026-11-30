@@ -527,9 +527,15 @@
     text-align: center;
   }
 
+  .site-header .brand-text {
+    min-width: 0;
+    max-width: 100%;
+  }
+
   .site-header .brand-text strong {
     align-self: center;
-    width: max-content;
+    width: fit-content;
+    max-width: 100%;
   }
 
   .site-header .brand-text em {
