@@ -118,15 +118,24 @@
 }
 
 
-/* Tagline: same archival print character as the wordmark, never italic. */
+/* Tagline: a separate depot-stamp imprint, kept close to the masthead. */
+.site-header .brand-text { gap: 4px; }
+.site-header .brand-text strong { margin-bottom: 0; }
 .site-header .brand-text em {
+  display: inline-block;
+  align-self: flex-start;
+  width: fit-content;
+  padding: 3px 7px 2px;
+  border: 1px double rgba(151, 126, 88, .62);
+  background: linear-gradient(180deg, rgba(151, 126, 88, .075), rgba(151, 126, 88, .025));
+  box-shadow: inset 0 0 0 1px rgba(151, 126, 88, .10), 0 1px 1px rgba(0, 0, 0, .22);
   font-style: normal;
   font-family: 'Special Elite', 'Courier Prime', 'Courier New', monospace;
-  font-size: clamp(.62rem, .92vw, .76rem);
-  letter-spacing: .055em;
-  line-height: 1.15;
+  font-size: clamp(.58rem, .86vw, .70rem);
+  letter-spacing: .09em;
+  line-height: 1.1;
   text-transform: none;
-  color: #b9aa8d;
-  opacity: .82;
-  text-shadow: .2px 0 rgba(185, 170, 141, .35), 0 1px 1px rgba(0, 0, 0, .28);
+  color: #9f8b69;
+  opacity: .9;
+  text-shadow: .15px 0 rgba(159, 139, 105, .25);
 }
