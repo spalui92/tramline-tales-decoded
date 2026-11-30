@@ -455,10 +455,24 @@ html.reduced .board .track { transform: none !important; }
 .tale-sub .summary { max-width: 46ch; font-size: clamp(18px, 1.5vw, 22px); font-style: italic; color: var(--paper-dim); margin: 0; line-height: 1.45; }
 .tale-sub .readtime { display: flex; align-items: center; gap: 12px; color: var(--paper-dim); }
 .tale-sub .readtime svg { width: 30px; color: var(--accent); }
-.margin-note { position: absolute; right: clamp(16px, 8vw, 160px); top: calc(var(--header-h) + clamp(40px, 9vh, 110px)); font-family: var(--f-hand); color: var(--accent); font-size: clamp(30px, 3vw, 46px); transform: rotate(-6deg); line-height: 1; }
+/* Handwritten margin note follows the headline in the editorial reading order.
+   Keep it in normal flow on desktop too; absolute positioning stranded it at the far edge
+   of the hero, disconnected from the title across every article category. */
+.margin-note {
+  position: relative;
+  display: block;
+  width: fit-content;
+  max-width: min(100%, 32ch);
+  margin: clamp(12px, 1.8vw, 22px) 0 0 4px;
+  font-family: var(--f-hand);
+  color: var(--accent);
+  font-size: clamp(27px, 2.5vw, 38px);
+  transform: rotate(-3deg);
+  transform-origin: left center;
+  line-height: 1;
+}
 @media (max-width: 720px) {
   .tale-sub { grid-template-columns: 1fr; }
-  .margin-note { position: static; display: inline-block; margin-top: 18px; }
 }
 
 .prose { max-width: 680px; margin: 0 auto; padding: 0 var(--gutter) clamp(60px, 8vw, 120px); font-size: clamp(19px, 1.25vw, 21px); line-height: 1.7; font-variation-settings: 'opsz' 18; }
