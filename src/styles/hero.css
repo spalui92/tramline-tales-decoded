@@ -89,7 +89,7 @@
   --ticket-ink: #30271b;
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between;
   gap: 10px; width: clamp(202px, 17vw, 224px); min-height: 42px;
-  box-sizing: border-box; padding: 6px 9px 6px 14px; margin-top: 2px;
+  box-sizing: border-box; padding: 6px 10.5px 6px 14px; margin-top: 2px;
   color: var(--ticket-ink); background: transparent; border: 0; border-radius: 0;
   text-decoration: none; box-shadow: none; transition: transform .22s ease, filter .22s ease;
 }
@@ -124,7 +124,7 @@
 .hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translate(2px, -2px); background: rgba(48,39,27,.08); }
 .hero .cta:focus-visible { outline: 2px solid var(--parch); outline-offset: 5px; }
 @media (max-width: 760px) {
-  .hero .cta { width: 190px; min-height: 39px; gap: 8px; padding: 5px 8px 5px 12px; }
+  .hero .cta { width: 190px; min-height: 39px; gap: 8px; padding: 5px 9px 5px 12px; }
   .hero .cta-label { font-size: .68rem; letter-spacing: .075em; }
   .hero .cta::after { right: 38px; }
   .hero .cta-arrow { flex-basis: 20px; width: 20px; height: 20px; font-size: .8rem; }
