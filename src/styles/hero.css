@@ -84,30 +84,31 @@
 .hero .pull--ed cite::before { content: ''; width: 22px; height: 1px; background: currentColor; }
 
 
-/* Departure marker: a tapered, rising dry-brush stroke. */
+/* Departure marker: a full-width, rising dry-brush paint stroke behind the label. */
 .hero .cta {
-  --placard: #b98c50; --placard-ink: #21180f;
+  --paint: #b98c50; --paint-ink: #21180f;
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between;
   gap: 12px; width: clamp(188px, 16vw, 215px); min-height: 36px;
   box-sizing: border-box; padding: 6px 12px 6px 14px; margin-top: 2px;
-  color: var(--placard-ink); background: transparent;
-  border: 0; border-radius: 0;
-  text-decoration: none; box-shadow: none;
+  color: var(--paint-ink); background: transparent;
+  border: 0; border-radius: 0; text-decoration: none; box-shadow: none;
   transition: transform .22s ease, filter .22s ease;
 }
 .hero .cta::before {
   content: ''; position: absolute; z-index: -1;
-  inset: 2px -5px 1px -7px;
+  inset: -5px -7px -5px -8px;
   transform: rotate(-2.4deg);
-  /* The brush begins fine at the lower-left and gains only a little body as it rises right. */
-  clip-path: polygon(0 67%, 7% 62%, 15% 57%, 24% 51%, 34% 46%, 45% 39%, 56% 33%, 67% 27%, 78% 20%, 89% 14%, 100% 8%,
-    99% 39%, 90% 43%, 80% 48%, 69% 53%, 58% 58%, 47% 63%, 36% 68%, 25% 72%, 15% 76%, 7% 79%, 1% 81%);
+  /* One continuous swipe: a fine entry at lower-left, gaining body beneath every word. */
+  clip-path: polygon(0 58%, 5% 48%, 14% 41%, 25% 35%, 38% 29%, 52% 24%, 66% 20%, 80% 16%, 93% 12%, 100% 8%,
+    99% 77%, 91% 81%, 80% 84%, 67% 87%, 53% 89%, 39% 90%, 27% 89%, 17% 86%, 9% 81%, 3% 74%, 0 68%);
+  /* Pigment, not paper: a warm painted body with dry bristle striations and broken edges. */
   background:
-    repeating-linear-gradient(4deg, transparent 0 3px, rgba(58, 38, 17, .2) 3px 4px, transparent 4px 7px),
-    repeating-linear-gradient(92deg, rgba(255, 226, 174, .12) 0 1px, transparent 1px 4px, rgba(65, 42, 18, .12) 4px 5px, transparent 5px 8px),
-    linear-gradient(100deg, rgba(137, 99, 49, .9), #b98c50 22%, #c19a61 53%, #a77a43 82%, rgba(126, 88, 43, .88));
-  filter: drop-shadow(0 2px 2px rgba(0,0,0,.28));
-  opacity: .94; pointer-events: none;
+    repeating-linear-gradient(2deg, transparent 0 2px, rgba(55, 31, 12, .19) 2px 2.7px, transparent 2.7px 5px),
+    repeating-linear-gradient(96deg, rgba(255, 226, 174, .16) 0 1px, transparent 1px 5px, rgba(62, 38, 15, .14) 5px 6px, transparent 6px 10px),
+    radial-gradient(ellipse at 18% 48%, rgba(226, 184, 119, .48), transparent 48%),
+    linear-gradient(100deg, #987044 0%, #b98c50 25%, #c49b62 56%, #b1844b 82%, #8f6639 100%);
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,.3));
+  opacity: .98; pointer-events: none;
 }
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
 .hero .cta-label {
