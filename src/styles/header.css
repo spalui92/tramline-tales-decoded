@@ -309,3 +309,37 @@
   .site-header .nav-cta:focus-visible { border-radius: 19px; }
 }
 
+
+
+/* Mobile masthead: keep the tram emblem at the left, but centre the wordmark and depot note in the available strip. */
+@media (max-width: 760px) {
+  .site-header { position: relative; }
+  .site-header .brand { position: static; }
+  .site-header .brand-tram { position: relative; z-index: 2; }
+  .site-header .brand-text {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    align-items: center;
+    justify-content: center;
+    width: max-content;
+    max-width: calc(100% - 112px);
+    gap: 3px;
+    text-align: center;
+  }
+  .site-header .brand-text strong {
+    margin: 0;
+    font-size: clamp(.98rem, 4.2vw, 1.2rem);
+    letter-spacing: .015em;
+    text-align: center;
+  }
+  .site-header .brand-text em {
+    align-self: center;
+    padding: 2px 5px;
+    font-size: clamp(.48rem, 2.1vw, .6rem);
+    letter-spacing: .045em;
+    text-align: center;
+    white-space: nowrap;
+  }
+}
