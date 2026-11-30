@@ -733,3 +733,26 @@ html.reduced .board .track { transform: none !important; }
 @media (prefers-reduced-motion: reduce) { .zip-rule { transition: none; } }
 
 /* a depot file or notice reads exactly like a tale; only its colour and number set it apart */
+
+/* Shared portrait treatment for the latest voters article: the same crop is used
+   on the homepage feature card and inside the article postcard. Shift the frame
+   toward the subject so the excess sky/empty headroom is trimmed away. */
+.postcard.is-voters-cover .img {
+  position: relative;
+  aspect-ratio: 1.22 / 1;
+  overflow: hidden;
+  background: #100d0b;
+}
+.postcard.is-voters-cover .img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 100%;
+  transform: scale(1.16) translateY(-4%);
+  transform-origin: center bottom;
+}
+@media (max-width: 720px) {
+  .postcard.is-voters-cover .img { aspect-ratio: 1.18 / 1; }
+}
+
