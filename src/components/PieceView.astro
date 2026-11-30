@@ -120,7 +120,7 @@ const jsonld = {
         const originalJpeg = ORIGINAL_JPEGS['/' + b.src];
         const portrait = ['images/federer-02.jpg', 'images/federer-05.jpg', 'images/federer-08.jpg'].includes(b.src) || b.image.height > b.image.width * 1.08;
         return (
-          <figure class:list={["postcard", portrait && "is-portrait"]} style={`--r:${r}deg;--clip:${clipHex};--cx:${cx}%`} data-postcard>
+          <figure class:list={["postcard", portrait && "is-portrait", b.src === "images/the final boss of india _ narendra modi _ ultra cinematic composition _ 4k wallpaper.jpeg" && "is-voters-cover"]} style={`--r:${r}deg;--clip:${clipHex};--cx:${cx}%`} data-postcard>
             <div class="card">
               <Clip class="pclip" />
               <div class="img" data-clip>
