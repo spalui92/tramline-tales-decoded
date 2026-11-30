@@ -209,7 +209,7 @@
   }
 
   .site-header .brand-text em {
-    font-size: clamp(.48rem, .62vw, .55rem);
+    font-size: clamp(.72rem, .83vw, .9rem);
     line-height: 1;
     padding: 3px 7px 2px;
     letter-spacing: .075em;
