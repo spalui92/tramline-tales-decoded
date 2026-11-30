@@ -412,14 +412,14 @@
 
 
 
-/* Desktop nav restoration: original Allura lettering with the approved station dividers. */
+/* Desktop nav: uppercase condensed labels separated by thin highway-style dashed strips. Desktop only. */
 @media (min-width: 1181px) {
   .site-header .nav {
     align-items: center;
     gap: clamp(15px, 1.45vw, 24px);
-    font-family: 'Arial Narrow', 'Roboto Condensed', 'Oswald', sans-serif;
+    font-family: 'Oswald', 'Arial Narrow', sans-serif;
     font-size: clamp(.72rem, .82vw, .88rem);
-    font-weight: 600;
+    font-weight: 500;
     letter-spacing: .065em;
     line-height: normal;
     text-transform: uppercase;
@@ -433,7 +433,7 @@
     position: relative;
     padding: 5px 0;
     color: #e4c995;
-    text-transform: none;
+    text-transform: uppercase;
     white-space: nowrap;
     text-shadow: 0 1px 4px rgba(0,0,0,.58);
     text-decoration-line: underline;
@@ -451,34 +451,26 @@
     text-decoration-color: rgba(240,189,97,.9);
   }
 
-  /* Fine brass station rail with a small circular stop marker. */
+  /* Thin highway-style divider: a short dashed centre line, like an NH lane marking. */
   .site-header .nav a + a::before {
     content: "";
     display: block;
     position: absolute;
     left: calc(clamp(15px, 1.45vw, 24px) / -2 - 1px);
     top: 50%;
-    width: 1px;
-    height: 22px;
+    width: 2px;
+    height: 20px;
     border: 0;
     border-radius: 0;
-    background: linear-gradient(180deg, transparent, rgba(210,174,112,.82) 20%, rgba(210,174,112,.82) 80%, transparent);
+    background: repeating-linear-gradient(180deg, rgba(210,174,112,.9) 0 5px, transparent 5px 9px);
     transform: translateY(-50%);
     box-shadow: none;
-    opacity: .8;
+    opacity: .85;
   }
 
+  /* Stop marker retired in favour of the plain road strip. */
   .site-header .nav a + a::after {
-    content: "";
-    position: absolute;
-    left: calc(clamp(15px, 1.45vw, 24px) / -2 - 3px);
-    top: 50%;
-    width: 5px;
-    height: 5px;
-    border: 1px solid rgba(210,174,112,.88);
-    border-radius: 50%;
-    background: #24170e;
-    transform: translateY(-50%);
-    box-shadow: 0 0 0 2px rgba(210,174,112,.07);
+    content: none;
+    display: none;
   }
 }
