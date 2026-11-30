@@ -24,7 +24,7 @@ const latestTale = newestFirst[0];
 // "Also running" is a date-led feed, not a ranking of editorial lines.
 // Each line contributes its latest published piece; the cards are then sorted newest first.
 const alsoRunning = [
-  latestTale && { piece: latestTale, kind: 'tale', label: 'RANDOM CURLY TALES', category: 'THE MAIN LINE', description: latestTale.slug === '2026-11-28' ? 'Who owns the RF monogram?' : 'Unexpected stories, cultural curiosities and ideas that take the scenic route.' },
+  latestTale && { piece: latestTale, kind: 'tale', label: 'RANDOM CURLY TALES', category: 'THE MAIN LINE', description: latestTale.slug === '2026-11-28' ? latestTale.summary : 'Unexpected stories, cultural curiosities and ideas that take the scenic route.' },
   latestSocio && { piece: latestSocio, kind: 'socio', label: "DEXTER'S LAB", category: 'SOCIETY · POLITICS · CULTURE', description: 'Ideas, power and public life, examined beyond the headlines.' },
   latestDepot && { piece: latestDepot, kind: 'depot', label: 'CAMPAIGN CRUSHERS', category: 'THE CAMPAIGN WORKSHOP', description: 'The idea, audience and strategy behind work that makes people stop and look.' },
   latestStudy && { piece: latestStudy, kind: 'positioning', label: 'BRAND POSITIONING', category: 'THE POSITIONING WORKBENCH', description: 'Market context, competitor choices, consumer insight and the position a brand can credibly own.' },
