@@ -125,7 +125,8 @@
   position: relative;
   z-index: 0;
   display: inline-block;
-  align-self: flex-start;
+  align-self: center;
+  text-align: center;
   padding: 4px 9px 3px;
   border: 0;
   background: none;
