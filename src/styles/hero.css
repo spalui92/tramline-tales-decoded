@@ -101,11 +101,11 @@
   /* Match the exact weathered depot-poster brush treatment used behind "Notes from the depot". */
   clip-path: polygon(1% 19%, 7% 12%, 14% 17%, 22% 8%, 31% 13%, 42% 5%, 53% 12%, 64% 7%, 75% 14%, 85% 8%, 94% 16%, 100% 11%, 97% 34%, 100% 48%, 96% 64%, 99% 82%, 91% 88%, 81% 83%, 70% 94%, 59% 86%, 48% 95%, 37% 87%, 26% 94%, 16% 85%, 7% 91%, 0 77%, 4% 61%, 0 45%);
   background:
-    repeating-linear-gradient(4deg, transparent 0 3px, rgba(65, 45, 23, .18) 3px 4px),
-    repeating-linear-gradient(92deg, rgba(198, 165, 111, .16) 0 2px, rgba(130, 99, 59, .12) 2px 4px, transparent 4px 7px),
-    linear-gradient(100deg, rgba(105, 79, 47, .82), rgba(153, 119, 72, .88) 24%, rgba(137, 105, 65, .82) 72%, rgba(91, 68, 42, .78));
-  filter: drop-shadow(0 2px 2px rgba(0,0,0,.3));
-  opacity: .9; pointer-events: none;
+    repeating-linear-gradient(4deg, transparent 0 3px, rgba(65, 45, 23, .13) 3px 4px),
+    repeating-linear-gradient(92deg, rgba(220, 197, 157, .18) 0 2px, rgba(130, 99, 59, .08) 2px 4px, transparent 4px 7px),
+    linear-gradient(100deg, rgba(151, 126, 88, .56), rgba(177, 151, 109, .64) 24%, rgba(163, 137, 96, .58) 72%, rgba(133, 109, 75, .5));
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,.22));
+  opacity: .86; pointer-events: none;
 }
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
 .hero .cta-label {
@@ -114,19 +114,21 @@
   font-weight: 700; line-height: 1.2; letter-spacing: .085em; text-transform: uppercase; white-space: nowrap;
 }
 .hero .cta-arrow {
-  position: relative; z-index: 1; display: inline-block; flex: 0 0 auto; font-family: var(--f-mono);
-  font-size: 1.2rem; font-weight: 800; line-height: 1; -webkit-text-stroke: .45px currentColor;
-  text-shadow: 0 0 .5px currentColor; transition: transform .22s ease;
+  position: relative; z-index: 1; display: inline-grid; place-items: center; flex: 0 0 30px;
+  width: 30px; height: 30px; box-sizing: border-box; border: 1.25px solid currentColor; border-radius: 50%;
+  font-family: var(--f-mono); font-size: 1.12rem; font-weight: 800; line-height: 1;
+  -webkit-text-stroke: .4px currentColor; text-shadow: 0 0 .5px currentColor;
+  transition: transform .22s ease, background .22s ease;
 }
 .hero .cta:hover, .hero .cta:focus-visible {
   transform: translateY(-1px); filter: brightness(1.08);
 }
-.hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translateX(4px); }
+.hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translate(3px, -3px); background: rgba(33,24,15,.08); }
 .hero .cta:focus-visible { outline: 2px solid var(--parch); outline-offset: 5px; }
 @media (max-width: 760px) {
   .hero .cta { width: 176px; min-height: 34px; gap: 8px; padding: 5px 10px 5px 11px; }
   .hero .cta-label { font-size: .68rem; letter-spacing: .075em; }
-  .hero .cta-arrow { font-size: 1.05rem; }
+  .hero .cta-arrow { flex-basis: 27px; width: 27px; height: 27px; font-size: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .hero .cta, .hero .cta-arrow { transition: none; } }
 
