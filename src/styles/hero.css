@@ -489,3 +489,18 @@
 @media (max-width: 760px) and (max-height: 620px) {
   .hero .pull.pull--ed { font-size: clamp(1.05rem, min(5vw, 3.2svh), 1.5rem); }
 }
+
+/* Mobile cinematic editorial: left-aligned identity, centred invitation. */
+@media (max-width: 760px) {
+  .hero-footer { align-items: center; gap: clamp(10px, 1.8svh, 18px); }
+  .hero .pull.pull--ed { text-align: center; padding-left: 0; width: 100%; font-size: clamp(1.1rem, min(5vw, 3.2svh), 1.55rem); }
+  .hero .pull--ed::before { position: static; display: block; font-size: 2.2em; line-height: .65; margin-bottom: .05em; }
+  .hero .pull--ed p { max-width: none; text-align: center; }
+  .hero .pull--ed cite { justify-content: center; margin-top: .6em; }
+  .hero .pull--ed cite::after { content: ''; width: 22px; height: 1px; background: currentColor; }
+  .hero .cta { align-self: center; margin-inline: auto; }
+}
+@media (max-width: 760px) and (max-height: 620px) {
+  .hero-footer { gap: 8px; }
+  .hero .pull.pull--ed { font-size: clamp(1rem, min(4.8vw, 3svh), 1.4rem); }
+}
