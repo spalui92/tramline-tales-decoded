@@ -504,3 +504,12 @@
   .hero-footer { gap: 8px; }
   .hero .pull.pull--ed { font-size: clamp(1rem, min(4.8vw, 3svh), 1.4rem); }
 }
+
+/* Recover first-fold space without changing the cinematic editorial alignment. */
+@media (max-width: 760px) {
+  .hero-copy { margin-top: clamp(100px, 33svh, 340px); }
+  .hero .pull--ed::before { margin-bottom: 0; }
+}
+@media (max-width: 760px) and (max-height: 620px) {
+  .hero-copy { margin-top: clamp(65px, 21svh, 135px); }
+}
