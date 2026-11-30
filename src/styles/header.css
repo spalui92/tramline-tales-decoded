@@ -63,3 +63,15 @@
   .site-header .nav a { white-space: normal; line-height: 1.35; }
   .site-header .nav.open { max-height: min(520px, calc(100dvh - var(--header-h))); overflow-y: auto; }
 }
+
+/* Tramline Tales wordmark: lighter, worn typewriter ink rather than a heavy display face. */
+.site-header .brand-text strong {
+  font-family: 'Special Elite', 'Courier Prime', 'Courier New', monospace;
+  font-weight: 400;
+  font-size: clamp(1.12rem, 1.8vw, 1.52rem);
+  letter-spacing: .045em;
+  color: #b9aa8d;
+  opacity: .82;
+  text-shadow: .35px .45px 0 rgba(236, 228, 210, .16), 0 1px 2px rgba(0, 0, 0, .38);
+  -webkit-font-smoothing: antialiased;
+}
