@@ -576,7 +576,7 @@ The Special Intensive Revision exercise in West Bengal has brought the issue of 
 
 The process has generated extensive concerns surrounding deletions, documentation, appeals and administrative accessibility.
 
-![A public-interest visual on the Special Intensive Revision controversy.](images/Gyanesh%20Kumar%20Row_%20CJP%20Demands%20CEC%20Resignation%20as%20SIR%20Controversy%20Intensifies_Check%20out%20the%20website%20for%20more%20details_%23jewellerydesign%20%23Finance%20%23News%20%23FilmNews%20%20%23electioncommissionofindia.jpeg)
+![A public-interest visual on the Special Intensive Revision controversy.](images/gyanesh-kumar-sir-controversy.jpeg)
 
 The Election Commission's submissions before the Supreme Court in 2026 have also brought the scale of the appeal process into public discussion.
 
