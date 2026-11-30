@@ -409,3 +409,71 @@
     font-family: 'Courier Prime', 'Courier New', monospace;
   }
 }
+
+
+/* Navigation reset: readable two-line calligraphy, clear brass separators and a
+   dependable hover underline. Keep this scoped to desktop; mobile remains a menu. */
+@media (min-width: 1181px) {
+  .site-header .nav {
+    --ng: clamp(18px, 1.55vw, 27px);
+    gap: var(--ng);
+    align-items: center;
+    font-family: 'Allura', cursive;
+    font-size: clamp(1.38rem, 1.55vw, 1.78rem);
+    font-weight: 400;
+    letter-spacing: .012em;
+    line-height: .82;
+    text-transform: none;
+  }
+  .site-header .nav a {
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    padding: 7px 2px 10px;
+    color: #e4c995;
+    white-space: nowrap;
+    text-transform: none;
+    text-shadow: 0 1px 4px rgba(0,0,0,.62);
+    transition: color .2s ease, text-shadow .2s ease;
+  }
+  .site-header .nav a span { display: block; }
+  .site-header .nav a::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    right: 10%;
+    bottom: 3px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #d9a441 18%, #f0cf86 50%, #d9a441 82%, transparent);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform .22s ease;
+    opacity: .95;
+  }
+  .site-header .nav a:hover,
+  .site-header .nav a:focus-visible,
+  .site-header .nav a[aria-current='page'] {
+    color: #f2d69d;
+    text-shadow: 0 0 9px rgba(217,164,65,.2);
+  }
+  .site-header .nav a:hover::after,
+  .site-header .nav a:focus-visible::after,
+  .site-header .nav a[aria-current='page']::after { transform: scaleX(1); }
+  .site-header .nav a + a::before {
+    content: "";
+    position: absolute;
+    left: calc(var(--ng) / -2 - 1px);
+    top: 50%;
+    width: 2px;
+    height: 31px;
+    border: 0;
+    border-radius: 2px;
+    background: linear-gradient(180deg, transparent, rgba(226,190,126,.95) 18%, rgba(226,190,126,.95) 82%, transparent);
+    transform: translateY(-50%);
+    box-shadow: 0 0 0 1px rgba(210,174,112,.12), 0 0 8px rgba(210,174,112,.14);
+    opacity: .95;
+  }
+}
