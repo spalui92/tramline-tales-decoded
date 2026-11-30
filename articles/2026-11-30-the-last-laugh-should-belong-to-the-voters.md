@@ -80,7 +80,7 @@ Narendra Modi, who had spent years building his political reputation in Gujarat,
 
 The country was about to experience a different style of political communication.
 
-![A cinematic portrait of Narendra Modi, the central political figure in the article.](../images/the final boss of india _ narendra modi _ ultra cinematic composition _ 4k wallpaper.jpeg)
+![A cinematic portrait of Narendra Modi, the central political figure in the article.](images/the final boss of india _ narendra modi _ ultra cinematic composition _ 4k wallpaper.jpeg)
 
 ---
 
@@ -122,7 +122,7 @@ And 2014 became the turning point.
 
 But the real test was yet to come.
 
-![The leadership trio associated with the ruling political project.](../images/narendra modi _ amit shah _ yogi adityanath _ 4k wallpaper _ aishwary khatri.jpeg)
+![The leadership trio associated with the ruling political project.](images/narendra modi _ amit shah _ yogi adityanath _ 4k wallpaper _ aishwary khatri.jpeg)
 
 Could the Gujarat development narrative translate into a national governance framework?
 
@@ -174,7 +174,7 @@ It must also be evaluated against the outcomes it actually produces.
 
 And the commoner deserves more than a succession of celebratory press conferences.
 
-![The everyday citizen caught in the crosscurrents of political change.](../images/full screen wallpaper HD.jpeg)
+![The everyday citizen caught in the crosscurrents of political change.](images/full screen wallpaper HD.jpeg)
 
 ### The documentation marathon
 
@@ -302,7 +302,7 @@ Nor should a Muslim, Christian, Sikh or any other citizen have to demonstrate th
 
 The Constitution doesn't distribute citizenship according to religious enthusiasm.
 
-![Narendra Modi at Somnath, where faith and political symbolism meet.](../images/🕉️ PM Narendra Modi at Somnath Jyotirlinga _ Somnath Swabhiman Parv ✨.jpeg)
+![Narendra Modi at Somnath, where faith and political symbolism meet.](images/🕉️ PM Narendra Modi at Somnath Jyotirlinga _ Somnath Swabhiman Parv ✨.jpeg)
 
 Neither should the administration.
 
@@ -404,7 +404,7 @@ And what does the public know about the relationship between political donations
 
 A democracy cannot treat the financing of its political machinery as an administrative secret.
 
-![The institutional insignia of the Government of India.](../images/download (1).jpeg)
+![The institutional insignia of the Government of India.](images/download (1).jpeg)
 
 ---
 
@@ -496,7 +496,7 @@ Not a campaign prop.
 
 The treatment of Bengali-speaking migrant workers in several states during 2025 deserves particular attention.
 
-![A migrant worker navigating the everyday realities of movement and livelihood.](../images/cjp.jpeg)
+![A migrant worker navigating the everyday realities of movement and livelihood.](images/cjp.jpeg)
 
 Investigative reporting documented cases in which people from West Bengal were detained as suspected Bangladeshi nationals.
 
@@ -562,7 +562,7 @@ Equally, questions about electoral data shouldn't be dismissed merely because th
 
 The appropriate response is transparency.
 
-![A public demonstration calling attention to electoral accountability.](../images/Cjp haters.jpeg)
+![A public demonstration calling attention to electoral accountability.](images/Cjp haters.jpeg)
 
 Constituency-level data. Documented procedures. Accessible records. Credible independent scrutiny.
 
@@ -576,7 +576,7 @@ The Special Intensive Revision exercise in West Bengal has brought the issue of 
 
 The process has generated extensive concerns surrounding deletions, documentation, appeals and administrative accessibility.
 
-![A public-interest visual on the Special Intensive Revision controversy.](../images/Gyanesh Kumar Row_ CJP Demands CEC Resignation as SIR Controversy Intensifies_Check out the website for more details_#jewellerydesign #Finance #News #FilmNews  #electioncommissionofindia.jpeg)
+![A public-interest visual on the Special Intensive Revision controversy.](images/Gyanesh Kumar Row_ CJP Demands CEC Resignation as SIR Controversy Intensifies_Check out the website for more details_#jewellerydesign #Finance #News #FilmNews  #electioncommissionofindia.jpeg)
 
 The Election Commission's submissions before the Supreme Court in 2026 have also brought the scale of the appeal process into public discussion.
 
@@ -608,7 +608,7 @@ An engine is useful only if the vehicle can actually move.
 
 The wheels of a democracy are its citizens.
 
-![A protest image reflecting the citizen's place in the democratic process.](../images/download (2).jpeg)
+![A protest image reflecting the citizen's place in the democratic process.](images/download (2).jpeg)
 
 Their participation. Their constitutional rights. Their ability to hold elected representatives accountable.
 
@@ -670,7 +670,7 @@ And the media isn't doing its job merely because it has managed to fill an hour 
 
 The Republic belongs to its citizens.
 
-![A citizen-facing reminder that public power ultimately rests with the people.](../images/Cjp 🙏.jpeg)
+![A citizen-facing reminder that public power ultimately rests with the people.](images/Cjp 🙏.jpeg)
 
 Whether they live in Bengal, Gujarat, Maharashtra, Tamil Nadu, Bihar, Kashmir or anywhere else in this vast country, their electoral participation must carry the same significance.
 
@@ -732,7 +732,7 @@ And if that instrument is weakened, compromised or made inaccessible, the proble
 
 It is about the Republic itself.
 
-![A visual reminder of the democratic institutions at stake.](../images/Indian court.jpeg)
+![A visual reminder of the democratic institutions at stake.](images/Indian court.jpeg)
 
 The engines may continue to roar.
 
