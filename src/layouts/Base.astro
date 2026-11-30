@@ -34,6 +34,9 @@ const favicon = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www
 <meta name="author" content={cfg.author} />
 <meta name="theme-color" content="#0c0b09" />
 <link rel="canonical" href={canonical} />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet" />
 <link rel="icon" href={favicon} />
 <link rel="alternate" type="application/rss+xml" title={cfg.name} href={href('rss.xml')} />
 <meta property="og:site_name" content={cfg.name} />
@@ -72,8 +75,10 @@ const favicon = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www
     <span class="brand-text"><strong>Tramline Tales</strong><em>Notes from the depot</em></span>
   </a>
   <nav class="nav mono" id="site-nav" aria-label="Main">
-    {KINDS.map((k) => (
-      <a href={href(`${SECTIONS[k].dir}/`)} data-cursor="link" data-kind={k} aria-current={page === 'archive' && Astro.url.pathname.includes(`/${SECTIONS[k].dir}/`) ? 'page' : undefined}>{SECTIONS[k].label}</a>
+    {KINDS.map((k, i) => (
+      <a href={href(`${SECTIONS[k].dir}/`)} data-cursor="link" data-kind={k} aria-current={page === 'archive' && Astro.url.pathname.includes(`/${SECTIONS[k].dir}/`) ? 'page' : undefined}>
+        {i === 0 ? <><span>random curly</span><span>tales</span></> : SECTIONS[k].label.toLowerCase()}
+      </a>
     ))}
     <a class="nav-extra" href={href('#about')} data-cursor="link">About</a>
     <a class="nav-extra nav-cta-m" href={href('archive/')} data-cursor="link">Enter the archive</a>
