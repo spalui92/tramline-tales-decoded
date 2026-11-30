@@ -481,3 +481,11 @@
   .hero .tag .paper { background: url('../assets/hero/tag-parchment.webp') center / 100% 100% no-repeat; }
   .hero .tag .txt { font-size: clamp(.46rem, 2vw, .60rem); letter-spacing: .015em; gap: .25em; }
 }
+
+/* Mobile plaque: increase height by its original height; preserve width and finish. */
+@media (max-width: 760px) {
+  .hero .tag { height: 42px; }
+}
+@media (max-width: 760px) and (max-height: 620px) {
+  .hero .pull.pull--ed { font-size: clamp(1.05rem, min(5vw, 3.2svh), 1.5rem); }
+}
