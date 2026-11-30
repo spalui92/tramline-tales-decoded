@@ -84,7 +84,7 @@
 .hero .pull--ed cite::before { content: ''; width: 22px; height: 1px; background: currentColor; }
 
 
-/* Departure marker: a weathered dry-brush stroke, with the label kept crisp and legible. */
+/* Departure marker: a tapered, rising dry-brush stroke. */
 .hero .cta {
   --placard: #b98c50; --placard-ink: #21180f;
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between;
@@ -98,8 +98,10 @@
 .hero .cta::before {
   content: ''; position: absolute; z-index: -1;
   inset: 2px -5px 1px -7px;
-  transform: rotate(-1.2deg);
-  clip-path: polygon(1% 24%, 5% 16%, 12% 20%, 18% 8%, 27% 15%, 35% 5%, 44% 13%, 54% 7%, 64% 14%, 73% 5%, 82% 13%, 91% 8%, 99% 18%, 96% 34%, 100% 48%, 96% 63%, 99% 78%, 91% 86%, 82% 81%, 73% 94%, 62% 86%, 51% 96%, 41% 87%, 30% 94%, 20% 85%, 10% 91%, 0 78%, 4% 62%, 0 45%);
+  transform: rotate(-2.4deg);
+  /* The brush begins fine at the lower-left and gains only a little body as it rises right. */
+  clip-path: polygon(0 67%, 7% 62%, 15% 57%, 24% 51%, 34% 46%, 45% 39%, 56% 33%, 67% 27%, 78% 20%, 89% 14%, 100% 8%,
+    99% 39%, 90% 43%, 80% 48%, 69% 53%, 58% 58%, 47% 63%, 36% 68%, 25% 72%, 15% 76%, 7% 79%, 1% 81%);
   background:
     repeating-linear-gradient(4deg, transparent 0 3px, rgba(58, 38, 17, .2) 3px 4px, transparent 4px 7px),
     repeating-linear-gradient(92deg, rgba(255, 226, 174, .12) 0 1px, transparent 1px 4px, rgba(65, 42, 18, .12) 4px 5px, transparent 5px 8px),
@@ -109,17 +111,14 @@
 }
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
 .hero .cta-label {
-  position: relative; display: inline-block; padding: 0 0 0 14px;
+  position: relative; display: inline-block; padding: 0;
   font-family: var(--f-mono); font-size: clamp(.76rem, .88vw, .88rem);
   font-weight: 700; line-height: 1.2; letter-spacing: .085em; text-transform: uppercase; white-space: nowrap;
 }
-.hero .cta-label::after {
-  content: ''; position: absolute; left: 0; top: 50%; width: 3px; height: 18px;
-  transform: translateY(-50%); border-radius: 1px; background: #641c2b;
-}
 .hero .cta-arrow {
   position: relative; z-index: 1; display: inline-block; flex: 0 0 auto; font-family: var(--f-mono);
-  font-size: 1.1rem; line-height: 1; transition: transform .22s ease;
+  font-size: 1.2rem; font-weight: 800; line-height: 1; -webkit-text-stroke: .45px currentColor;
+  text-shadow: 0 0 .5px currentColor; transition: transform .22s ease;
 }
 .hero .cta:hover, .hero .cta:focus-visible {
   transform: translateY(-1px); filter: brightness(1.08);
@@ -129,7 +128,7 @@
 @media (max-width: 760px) {
   .hero .cta { width: 176px; min-height: 34px; gap: 8px; padding: 5px 10px 5px 11px; }
   .hero .cta-label { font-size: .68rem; letter-spacing: .075em; }
-  .hero .cta-arrow { font-size: .95rem; }
+  .hero .cta-arrow { font-size: 1.05rem; }
 }
 @media (prefers-reduced-motion: reduce) { .hero .cta, .hero .cta-arrow { transition: none; } }
 
