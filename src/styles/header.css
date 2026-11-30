@@ -165,7 +165,7 @@
   }
 
   .site-header .brand-text em {
-    font-size: clamp(.64rem, .92vw, .78rem);
+    font-size: clamp(.77rem, 1.1vw, .94rem);
   }
 
   .site-header .nav {
@@ -337,7 +337,7 @@
   .site-header .brand-text em {
     align-self: center;
     padding: 2px 5px;
-    font-size: clamp(.54rem, 2.4vw, .68rem);
+    font-size: clamp(.65rem, 2.9vw, .82rem);
     letter-spacing: .045em;
     text-align: center;
     white-space: nowrap;
