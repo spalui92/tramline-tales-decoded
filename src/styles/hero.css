@@ -448,3 +448,16 @@
   .hero .cta { --stub: 46px; min-height: 40px; }
 }
 @media (max-width: 760px) and (max-height: 620px) { .hero-copy { margin-top: clamp(62px, 15svh, 105px); } .hero .rule { margin-block: 6px; } }
+
+/* Mobile: let the tram breathe, then align the fare plaque with the ticket. */
+@media (max-width: 760px) {
+  .hero { --mobile-ticket-w: min(190px, 100%); }
+  .hero .tag { --tag-w: var(--mobile-ticket-w); width: var(--mobile-ticket-w); height: clamp(20px, 3svh, 26px); margin-left: 0; padding-inline: 9px; }
+  .hero .tag .txt { font-size: clamp(.51rem, 2.25vw, .63rem); letter-spacing: .025em; gap: .35em; }
+  .hero .cta { width: var(--mobile-ticket-w); }
+  .hero-copy { margin-top: clamp(105px, 32svh, 340px); }
+  .hero-bg { height: 44svh; }
+}
+@media (max-width: 760px) and (max-height: 620px) {
+  .hero-copy { margin-top: clamp(72px, 23svh, 145px); }
+}
