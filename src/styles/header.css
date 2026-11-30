@@ -519,3 +519,20 @@
     opacity: .9;
   }
 }
+
+/* Desktop wordmark: centred in the masthead, with the ink drips sitting under the letters only. Desktop only. */
+@media (min-width: 1181px) {
+  .site-header .brand-text {
+    align-items: center;
+    text-align: center;
+  }
+
+  .site-header .brand-text strong {
+    align-self: center;
+    width: max-content;
+  }
+
+  .site-header .brand-text em {
+    align-self: center;
+  }
+}
