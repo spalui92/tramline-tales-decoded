@@ -118,24 +118,40 @@
 }
 
 
-/* Tagline: a separate depot-stamp imprint, kept close to the masthead. */
+/* Tagline: a weathered depot-poster brush stroke, not a box or badge. */
 .site-header .brand-text { gap: 4px; }
 .site-header .brand-text strong { margin-bottom: 0; }
 .site-header .brand-text em {
+  position: relative;
+  z-index: 0;
   display: inline-block;
   align-self: flex-start;
-  width: fit-content;
-  padding: 3px 7px 2px;
-  border: 1px double rgba(151, 126, 88, .62);
-  background: linear-gradient(180deg, rgba(151, 126, 88, .075), rgba(151, 126, 88, .025));
-  box-shadow: inset 0 0 0 1px rgba(151, 126, 88, .10), 0 1px 1px rgba(0, 0, 0, .22);
+  padding: 4px 9px 3px;
+  border: 0;
+  background: none;
+  box-shadow: none;
   font-style: normal;
   font-family: 'Special Elite', 'Courier Prime', 'Courier New', monospace;
-  font-size: clamp(.58rem, .86vw, .70rem);
+  font-size: clamp(.60rem, .88vw, .72rem);
   letter-spacing: .09em;
   line-height: 1.1;
   text-transform: none;
-  color: #9f8b69;
-  opacity: .9;
-  text-shadow: .15px 0 rgba(159, 139, 105, .25);
+  color: #d0bd96;
+  opacity: .96;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, .65), .2px 0 rgba(208, 189, 150, .25);
+}
+.site-header .brand-text em::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 -5px 0 -7px;
+  transform: rotate(-1.8deg);
+  clip-path: polygon(1% 19%, 7% 12%, 14% 17%, 22% 8%, 31% 13%, 42% 5%, 53% 12%, 64% 7%, 75% 14%, 85% 8%, 94% 16%, 100% 11%, 97% 34%, 100% 48%, 96% 64%, 99% 82%, 91% 88%, 81% 83%, 70% 94%, 59% 86%, 48% 95%, 37% 87%, 26% 94%, 16% 85%, 7% 91%, 0 77%, 4% 61%, 0 45%);
+  background:
+    repeating-linear-gradient(4deg, transparent 0 3px, rgba(65, 45, 23, .18) 3px 4px),
+    repeating-linear-gradient(92deg, rgba(198, 165, 111, .16) 0 2px, rgba(130, 99, 59, .12) 2px 4px, transparent 4px 7px),
+    linear-gradient(100deg, rgba(105, 79, 47, .82), rgba(153, 119, 72, .88) 24%, rgba(137, 105, 65, .82) 72%, rgba(91, 68, 42, .78));
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .32));
+  opacity: .82;
+  pointer-events: none;
 }
