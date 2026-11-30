@@ -302,3 +302,94 @@
   .hero-footer { display: block; }
 }
 
+
+
+/* Final hero proportions: a slimmer fare strip, more deliberate title tracking,
+   and a compact quote/CTA pairing. */
+@media (min-width: 761px) {
+  .hero .tag {
+    aspect-ratio: 1000 / 285;
+    margin-bottom: clamp(7px, 1.05vh, 12px);
+  }
+  .hero .title { letter-spacing: .004em; }
+  .hero-footer {
+    width: min(100%, 790px);
+    justify-content: flex-start;
+    gap: clamp(30px, 5vw, 76px);
+  }
+  .hero .pull.pull--ed {
+    flex: 0 1 auto;
+    max-width: 540px;
+  }
+  .hero .cta {
+    margin-left: 0;
+    align-self: center;
+  }
+}
+
+/* Compact mobile first screen, tuned for shorter Android viewports as well.
+   Bring the whole opening composition upward so the fare strip, title, quote,
+   ticket CTA and torn-paper edge are visible together on initial load. */
+@media (max-width: 760px) {
+  .hero {
+    min-height: 0;
+    padding-top: calc(var(--head-h) + 8px);
+    padding-bottom: 52px;
+  }
+  .hero-bg {
+    height: 43svh;
+    background-position: 78% 38%;
+  }
+  .hero-copy {
+    --h1: clamp(2.75rem, 13.2vw, 4.4rem);
+    width: 100%;
+    margin-top: 17svh;
+  }
+  .hero .tag {
+    --tag-w: min(66vw, 250px);
+    aspect-ratio: 1000 / 285;
+    margin-bottom: 8px;
+    transform: rotate(-1.6deg);
+  }
+  .hero .tag .txt {
+    font-size: calc(var(--tag-w) * .055);
+    letter-spacing: .075em;
+  }
+  .hero .title { letter-spacing: .002em; line-height: .98; }
+  .hero .rule {
+    width: 72px;
+    height: 2px;
+    margin: 9px 0 11px;
+  }
+  .hero-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    margin-top: 0;
+  }
+  .hero .pull.pull--ed {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 1.35em;
+    margin: 0;
+    font-size: clamp(1.25rem, 5.4vw, 1.65rem);
+  }
+  .hero .pull--ed::before { font-size: 2.8em; }
+  .hero .pull--ed cite {
+    margin-top: .42em;
+    font-size: .52rem;
+    letter-spacing: .18em;
+  }
+  .hero .cta {
+    width: 190px;
+    min-height: 38px;
+    margin-top: 0;
+    padding: 5px 9px 5px 12px;
+  }
+  .hero .cta-label { font-size: .7rem; }
+  .hero .cta-arrow { flex-basis: 20px; width: 20px; height: 20px; }
+  .hero .cta::after { right: 38px; top: 5px; bottom: 5px; }
+  .hero .torn { height: 30px; }
+}
