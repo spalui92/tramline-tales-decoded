@@ -184,3 +184,71 @@
     opacity: .9;
   }
 }
+
+/* Desktop proportions: keep the masthead comfortably inside the header strip. */
+@media (min-width: 1181px) {
+  .site-header .brand {
+    gap: 10px;
+    max-height: calc(var(--header-h) * .75);
+    align-items: center;
+  }
+
+  .site-header .brand-tram {
+    width: 27px;
+  }
+
+  .site-header .brand-text {
+    gap: 2px;
+    max-height: calc(var(--header-h) * .75);
+    justify-content: center;
+  }
+
+  .site-header .brand-text strong {
+    font-size: clamp(.88rem, 1.22vw, 1.02rem);
+    line-height: .95;
+  }
+
+  .site-header .brand-text em {
+    font-size: clamp(.48rem, .62vw, .55rem);
+    line-height: 1;
+    padding: 3px 7px 2px;
+    letter-spacing: .075em;
+  }
+
+  /* Five clear editorial destinations, separated by small brass station markers. */
+  .site-header .nav {
+    --ng: clamp(13px, 1.28vw, 20px);
+    gap: var(--ng);
+    font-size: clamp(.58rem, .64vw, .68rem);
+    letter-spacing: .04em;
+  }
+
+  .site-header .nav a + a::before {
+    left: calc(var(--ng) / -2 - 2px);
+    top: 50%;
+    width: 5px;
+    height: 5px;
+    border: 1px solid rgba(217, 164, 65, .9);
+    border-radius: 1px;
+    background: linear-gradient(135deg, rgba(240, 205, 130, .95), rgba(145, 98, 34, .9));
+    transform: translateY(-50%) rotate(45deg);
+    box-shadow: 0 0 0 2px rgba(217, 164, 65, .07), 0 0 7px rgba(217, 164, 65, .16);
+    opacity: .95;
+  }
+
+  .site-header .nav-cta {
+    padding: 8px 15px;
+    border-radius: 16px;
+    font-size: clamp(.58rem, .68vw, .70rem);
+    letter-spacing: .12em;
+    line-height: 1.1;
+    border-color: rgba(217, 164, 65, .72);
+    box-shadow: inset 0 1px 0 rgba(255, 226, 168, .08), 0 2px 10px rgba(0, 0, 0, .18);
+  }
+  .site-header .nav-cta:hover,
+  .site-header .nav-cta:focus-visible {
+    border-radius: 16px;
+    box-shadow: inset 0 1px 0 rgba(255, 239, 202, .22), 0 3px 14px rgba(217, 164, 65, .16);
+  }
+}
+
