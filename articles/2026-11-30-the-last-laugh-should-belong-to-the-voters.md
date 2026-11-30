@@ -404,7 +404,7 @@ And what does the public know about the relationship between political donations
 
 A democracy cannot treat the financing of its political machinery as an administrative secret.
 
-![The institutional insignia of the Government of India.](images/download (1).jpeg)
+![The institutional insignia of the Government of India.](images/download%20%281%29.jpeg)
 
 ---
 
@@ -608,7 +608,7 @@ An engine is useful only if the vehicle can actually move.
 
 The wheels of a democracy are its citizens.
 
-![A protest image reflecting the citizen's place in the democratic process.](images/download (2).jpeg)
+![A protest image reflecting the citizen's place in the democratic process.](images/download%20%282%29.jpeg)
 
 Their participation. Their constitutional rights. Their ability to hold elected representatives accountable.
 
