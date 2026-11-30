@@ -116,3 +116,17 @@
     radial-gradient(circle at 87% 30%, currentColor 0 .3px, transparent .6px);
   opacity: .42;
 }
+
+
+/* Tagline: same archival print character as the wordmark, never italic. */
+.site-header .brand-text em {
+  font-style: normal;
+  font-family: 'Special Elite', 'Courier Prime', 'Courier New', monospace;
+  font-size: clamp(.62rem, .92vw, .76rem);
+  letter-spacing: .055em;
+  line-height: 1.15;
+  text-transform: none;
+  color: #b9aa8d;
+  opacity: .82;
+  text-shadow: .2px 0 rgba(185, 170, 141, .35), 0 1px 1px rgba(0, 0, 0, .28);
+}
