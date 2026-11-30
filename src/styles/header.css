@@ -81,30 +81,39 @@
   -webkit-font-smoothing: antialiased;
 }
 
-/* Small ink trails hang from the wordmark's baseline; varied lengths keep them organic. */
+/* Detailed ink fringe: uneven pools, tapered trails and scattered droplets. */
 .site-header .brand-text strong::after {
   content: "";
   position: absolute;
   z-index: 1;
   left: 0;
   right: 0;
-  bottom: -5px;
-  height: 9px;
+  bottom: -10px;
+  height: 15px;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 30' preserveAspectRatio='none'%3E%3Cg fill='%23b9aa8d'%3E%3Cpath d='M8 0h22l-2 3-2 2-1 9-2 5-2-1-1-5-1-8-3-2-2 3-1 8-2 2-2-2-1-10-2-2z'/%3E%3Cpath d='M74 0h13l-1 4-3 2-1 7-2 3-2-2-1-7-3-2z'/%3E%3Cpath d='M118 0h27l-2 3-3 2-1 6-2 2-2-1-1-6-3-2-2 4-1 10-2 4-2-2-1-11-2-4z'/%3E%3Cpath d='M176 0h16l-1 3-3 2-1 5-2 2-2-2-1-5-3-2z'/%3E%3Cpath d='M226 0h31l-2 3-3 2-1 8-2 3-2-2-1-8-3-2-2 3-1 12-2 4-2-2-1-13-3-4z'/%3E%3Cpath d='M291 0h18l-1 3-3 2-1 6-2 2-2-2-1-6-3-2z'/%3E%3Cpath d='M344 0h25l-2 3-3 2-1 7-2 3-2-2-1-8-3-2-2 4-1 8-2 3-2-2-1-9-3-4z'/%3E%3Cpath d='M405 0h14l-1 4-3 2-1 7-2 2-2-2-1-7-3-2z'/%3E%3Cpath d='M451 0h28l-2 3-3 2-1 8-2 3-2-2-1-8-3-2-2 4-1 11-2 3-2-2-1-12-3-4z'/%3E%3Cpath d='M516 0h17l-1 3-3 2-1 6-2 2-2-2-1-6-3-2z'/%3E%3Cpath d='M562 0h30l-2 3-3 2-1 9-2 3-2-2-1-9-3-2-2 4-1 8-2 3-2-2-1-10-3-4z'/%3E%3Cpath d='M632 0h20l-1 3-3 2-1 7-2 2-2-2-1-7-3-2z'/%3E%3Ccircle cx='42' cy='7' r='1.2'/%3E%3Ccircle cx='56' cy='3' r='.8'/%3E%3Ccircle cx='101' cy='10' r='.9'/%3E%3Ccircle cx='158' cy='5' r='1'/%3E%3Ccircle cx='207' cy='8' r='.8'/%3E%3Ccircle cx='274' cy='4' r='1.1'/%3E%3Ccircle cx='326' cy='9' r='.8'/%3E%3Ccircle cx='386' cy='4' r='1'/%3E%3Ccircle cx='433' cy='9' r='.8'/%3E%3Ccircle cx='495' cy='5' r='1.1'/%3E%3Ccircle cx='545' cy='9' r='.8'/%3E%3Ccircle cx='609' cy='4' r='1'/%3E%3Ccircle cx='672' cy='8' r='.9'/%3E%3Ccircle cx='21' cy='22' r='.8'/%3E%3Ccircle cx='133' cy='25' r='.7'/%3E%3Ccircle cx='239' cy='23' r='.9'/%3E%3Ccircle cx='359' cy='26' r='.7'/%3E%3Ccircle cx='468' cy='23' r='.8'/%3E%3Ccircle cx='580' cy='25' r='.7'/%3E%3Ccircle cx='650' cy='21' r='.8'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  opacity: .88;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .24));
+}
+
+/* Fine overspray around the baseline, kept subtle so the wordmark stays legible. */
+.site-header .brand-text strong::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: -7px;
+  height: 10px;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 1.1px 1.7px at 3.5% 0, currentColor 96%, transparent 100%),
-    linear-gradient(currentColor, currentColor) 3.5% 0 / 1.1px 5px no-repeat,
-    radial-gradient(ellipse 1px 1.5px at 17% 0, currentColor 96%, transparent 100%),
-    linear-gradient(currentColor, currentColor) 17% 0 / 1px 3px no-repeat,
-    radial-gradient(ellipse 1.2px 1.8px at 31% 0, currentColor 96%, transparent 100%),
-    linear-gradient(currentColor, currentColor) 31% 0 / 1.2px 7px no-repeat,
-    radial-gradient(ellipse 1px 1.5px at 48% 0, currentColor 96%, transparent 100%),
-    linear-gradient(currentColor, currentColor) 48% 0 / 1px 4px no-repeat,
-    radial-gradient(ellipse 1.2px 1.8px at 63% 0, currentColor 96%, transparent 100%),
-    linear-gradient(currentColor, currentColor) 63% 0 / 1.2px 8px no-repeat,
-    radial-gradient(ellipse 1px 1.5px at 79% 0, currentColor 96%, transparent 100%),
-    linear-gradient(currentColor, currentColor) 79% 0 / 1px 4px no-repeat,
-    radial-gradient(ellipse 1.2px 1.8px at 94% 0, currentColor 96%, transparent 100%),
-    linear-gradient(currentColor, currentColor) 94% 0 / 1.2px 6px no-repeat;
-  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .24));
+    radial-gradient(circle at 6% 18%, currentColor 0 .55px, transparent .8px),
+    radial-gradient(circle at 22% 72%, currentColor 0 .45px, transparent .75px),
+    radial-gradient(circle at 39% 24%, currentColor 0 .5px, transparent .8px),
+    radial-gradient(circle at 57% 80%, currentColor 0 .45px, transparent .75px),
+    radial-gradient(circle at 73% 16%, currentColor 0 .55px, transparent .85px),
+    radial-gradient(circle at 91% 68%, currentColor 0 .45px, transparent .75px);
+  opacity: .72;
 }
