@@ -99,8 +99,8 @@ html.js [data-draw] path, html.js [data-draw] line { stroke-dasharray: 1; stroke
 /* the navbar logo: the masthead's tram, head on, beside TRAMLINE in spaced caps and Tales in italic */
 .brand-tram { width: 26px; height: auto; flex: none; }
 .brand .stack { display: flex; flex-direction: column; line-height: 0.9; }
-.brand .w1 { font-family: 'Bebas Neue', var(--f-mono); font-size: 15px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--paper); }
-.brand .w2 { font-family: 'Cormorant Garamond', var(--f-display); font-style: italic; font-weight: 500; font-size: 22px; color: var(--taxi); }
+.brand .w1 { font-family: 'Bebas Neue', var(--f-mono); font-size: 15px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--paper); -webkit-text-stroke: 0.12px currentColor; text-shadow: 0 0 0.2px currentColor; }
+.brand .w2 { font-family: 'Cormorant Garamond', var(--f-display); font-style: italic; font-weight: 500; font-size: 22px; color: var(--taxi); -webkit-text-stroke: 0.12px currentColor; text-shadow: 0 0 0.2px currentColor; }
 :root {
   /* ink that has worn off old print, used as a mask over the wordmark */
   --worn-a: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.75'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
