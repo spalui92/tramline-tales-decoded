@@ -394,3 +394,28 @@
   .hero .torn { height: 30px; }
 }
 
+
+
+/* Desktop CTA belongs beneath the quotation, not alongside it or floating independently. */
+@media (min-width: 761px) {
+  .hero-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 14px;
+    width: min(100%, 790px);
+  }
+
+  .hero .pull.pull--ed {
+    flex: none;
+    width: 100%;
+    max-width: 540px;
+    margin: 0;
+  }
+
+  .hero .cta {
+    align-self: flex-start;
+    margin: 0;
+  }
+}
