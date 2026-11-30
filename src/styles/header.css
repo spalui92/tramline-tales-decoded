@@ -156,3 +156,31 @@
   opacity: .82;
   pointer-events: none;
 }
+
+
+/* Desktop masthead refinement: lighter wordmark, quieter tagline, and warm route markers. */
+@media (min-width: 1181px) {
+  .site-header .brand-text strong {
+    font-size: clamp(1.02rem, 1.55vw, 1.30rem);
+  }
+
+  .site-header .brand-text em {
+    font-size: clamp(.58rem, .82vw, .68rem);
+  }
+
+  .site-header .nav {
+    gap: clamp(14px, 1.3vw, 21px);
+  }
+
+  /* Replace the old red dotted filaments with small, restrained brass diamonds. */
+  .site-header .nav a + a::before {
+    left: calc(var(--ng) / -2 - 2px);
+    width: 4px;
+    height: 4px;
+    background: rgba(198, 154, 73, .82);
+    border-radius: 0;
+    transform: translateY(-50%) rotate(45deg);
+    box-shadow: 0 0 0 1px rgba(198, 154, 73, .08);
+    opacity: .9;
+  }
+}
