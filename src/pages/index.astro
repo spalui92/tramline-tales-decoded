@@ -83,7 +83,7 @@ const jsonld = {
         <span class="sb-ghost" aria-hidden="true">{pad(latest.no)}</span>
         {latest.slug === '2026-11-28' ? (
           <a class="sb-cardlink" href={href(latest.path)} tabindex="-1" aria-hidden="true" data-cursor="Read" data-wipe={latest.colour} data-wipe-to={latest.title}>
-            <figure class="postcard sb-card" style={`--r:2.2deg;--clip:${latest.colour};--cx:62%`}>
+            <figure class:list={["postcard", "sb-card", latest.slug === "2026-11-30-the-last-laugh-should-belong-to-the-voters" && "is-voters-cover"]} style={`--r:2.2deg;--clip:${latest.colour};--cx:62%`}>
               <div class="card">
                 <Clip class="pclip" />
                 <div class="img"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Federer_serves_on_clay.jpg" alt="Roger Federer serving on clay at the 2016 Italian Open." loading="eager" /></div>
