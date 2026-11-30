@@ -477,12 +477,12 @@
   }
 }
 
-/* Desktop nav, final: Special Elite labels on one line, scaled to the viewport, separated by maroon zipper teeth. Desktop only. */
+/* Desktop nav, final: Special Elite labels on one line, separated by maroon zipper teeth. Desktop only. */
 @media (min-width: 1181px) {
   .site-header .nav {
-    gap: clamp(10px, 1.1vw, 22px);
+    gap: clamp(15px, 1.45vw, 24px);
     font-family: 'Special Elite', 'Courier Prime', monospace;
-    font-size: clamp(.7rem, .95vw, 1.2rem);
+    font-size: clamp(.62rem, .72vw, .76rem);
     font-weight: 400;
     letter-spacing: .04em;
     line-height: 1.2;
@@ -505,10 +505,10 @@
     content: "";
     display: block;
     position: absolute;
-    left: calc(clamp(10px, 1.1vw, 22px) / -2 - .3em);
+    left: calc(clamp(15px, 1.45vw, 24px) / -2 - 4px);
     top: 50%;
-    width: .6em;
-    height: 1.7em;
+    width: 8px;
+    height: 20px;
     border: 0;
     border-radius: 0;
     background:
@@ -517,31 +517,5 @@
     transform: translateY(-50%);
     box-shadow: none;
     opacity: .9;
-  }
-
-  .site-header .brand-text em {
-    font-size: clamp(.66rem, .9vw, .9rem);
-  }
-}
-
-/* Mobile and tablet nav: same Special Elite face, sized to the viewport, in the folding menu. */
-@media (max-width: 1180px) {
-  .site-header .nav {
-    font-family: 'Special Elite', 'Courier Prime', monospace;
-    font-size: clamp(.8rem, 2.6vw, 1.05rem);
-    letter-spacing: .04em;
-    text-transform: uppercase;
-  }
-
-  .site-header .nav a {
-    text-transform: uppercase;
-  }
-}
-
-/* Mobile masthead tagline: scaled with the screen width so it keeps its proportion. */
-@media (max-width: 760px) {
-  .site-header .brand-text em {
-    font-size: clamp(.6rem, 2.8vw, .8rem);
-    padding: 3px 7px;
   }
 }
