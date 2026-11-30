@@ -365,9 +365,9 @@
     justify-content: center;
     padding: 5px 0;
     color: #e4c995;
-    text-transform: none;
+    text-transform: uppercase;
     white-space: nowrap;
-    text-shadow: 0 1px 4px rgba(0,0,0,.58);
+    text-shadow: 0 1px 5px rgba(0,0,0,.45);
     transition: color .2s ease, text-shadow .2s ease;
   }
 
@@ -417,12 +417,12 @@
   .site-header .nav {
     align-items: center;
     gap: clamp(15px, 1.45vw, 24px);
-    font-family: 'Allura', 'Cormorant Garamond', cursive;
-    font-size: clamp(1.18rem, 1.42vw, 1.62rem);
-    font-weight: 400;
-    letter-spacing: .012em;
-    line-height: .88;
-    text-transform: none;
+    font-family: 'Arial Narrow', 'Roboto Condensed', 'Oswald', sans-serif;
+    font-size: clamp(.72rem, .82vw, .88rem);
+    font-weight: 600;
+    letter-spacing: .065em;
+    line-height: normal;
+    text-transform: uppercase;
   }
 
   .site-header .nav a {
