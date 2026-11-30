@@ -33,6 +33,7 @@ export type Block =
   | { t: 'quote'; line: string; gloss: string }
   | { t: 'list'; items: { mark: string; x: string }[] }
   | { t: 'post'; items: { line: string; gloss: string }[] }
+  | { t: 'credit'; title: string; detail: string }
   | { t: 'img'; caption: string; src: string; image: ImageMetadata };
 
 // The editorial lines are configured here. Set `kind:` in an article's header to choose one;
@@ -130,6 +131,8 @@ function parse(file: string, text: string) {
     words += chunk.split(' ').length;
     if (chunk.startsWith('### ')) { blocks.push({ t: 'sub', x: chunk.slice(4).trim() }); continue; }
     if (chunk.startsWith('## ')) { blocks.push({ t: 'h', x: chunk.slice(3).trim() }); continue; }
+    const credit = chunk.match(/^SOURCE \| ([^|]+) \| ([\\s\\S]+)$/);
+    if (credit) { blocks.push({ t: 'credit', title: credit[1].trim(), detail: credit[2].trim() }); continue; }
     // ॥ "A line someone said." Its meaning, in English.
     const q = chunk.match(/^॥\s*(.*)$/);
     if (q) {

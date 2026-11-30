@@ -100,6 +100,15 @@ const jsonld = {
             ))}</ul>
           </div>
         );
+        if (b.t === 'credit') return (
+          <section class="source-credit" data-reveal>
+            <span class="credit-mark" aria-hidden="true">✳</span>
+            <div class="credit-copy">
+              <h4>{b.title}</h4>
+              <p>{b.detail}</p>
+            </div>
+          </section>
+        );
         if (b.t === 'list') return (
           <ol class="az">{b.items.map((li) => <li><span class="mk" aria-hidden="true">{li.mark}</span><span>{li.x}</span></li>)}</ol>
         );
@@ -153,6 +162,46 @@ const jsonld = {
 </Base>
 
 <style is:global>
+  /* Source acknowledgements: a generous, readable ledger rather than a compressed bibliography. */
+  .source-credit {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: clamp(14px, 2vw, 24px);
+    align-items: start;
+    margin: clamp(18px, 2.5vw, 30px) 0;
+    padding: clamp(18px, 2.4vw, 28px) clamp(18px, 2.8vw, 34px);
+    border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+    border-left: 3px solid var(--accent, #ef4b36);
+    background: color-mix(in srgb, currentColor 3.5%, transparent);
+  }
+
+  .source-credit .credit-mark {
+    color: var(--accent, #ef4b36);
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  .source-credit h4 {
+    margin: 0 0 9px;
+    font-family: var(--font-display, inherit);
+    font-size: clamp(19px, 2vw, 25px);
+    font-weight: 600;
+    line-height: 1.15;
+  }
+
+  .source-credit p {
+    margin: 0;
+    max-width: 68ch;
+    font-size: 0.94em;
+    line-height: 1.7;
+    opacity: 0.82;
+  }
+
+  .prose h3.subhead {
+    margin-top: clamp(34px, 5vw, 56px);
+    margin-bottom: clamp(14px, 2vw, 22px);
+  }
+
   /* Keep the page title semantically H1, but give it less visual weight on desktop. */
   @media (min-width: 721px) {
     .tale-title {
