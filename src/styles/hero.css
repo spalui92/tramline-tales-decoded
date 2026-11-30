@@ -84,28 +84,29 @@
 .hero .pull--ed cite::before { content: ''; width: 22px; height: 1px; background: currentColor; }
 
 
-/* Departure marker: a full-width, rising dry-brush paint stroke behind the label. */
+/* Hero CTA: a compact vintage railway ticket, with clipped notches and a perforated stub. */
 .hero .cta {
-  --paint: #b98c50; --paint-ink: #21180f;
+  --ticket-ink: #30271b;
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between;
-  gap: 12px; width: clamp(188px, 16vw, 215px); min-height: 36px;
-  box-sizing: border-box; padding: 6px 12px 6px 14px; margin-top: 2px;
-  color: var(--paint-ink); background: transparent;
-  border: 0; border-radius: 0; text-decoration: none; box-shadow: none;
-  transition: transform .22s ease, filter .22s ease;
+  gap: 10px; width: clamp(202px, 17vw, 224px); min-height: 42px;
+  box-sizing: border-box; padding: 6px 9px 6px 14px; margin-top: 2px;
+  color: var(--ticket-ink); background: transparent; border: 0; border-radius: 0;
+  text-decoration: none; box-shadow: none; transition: transform .22s ease, filter .22s ease;
 }
 .hero .cta::before {
-  content: ''; position: absolute; z-index: -1;
-  inset: -5px -7px -5px -8px;
-  transform: rotate(-1.8deg);
-  /* Match the exact weathered depot-poster brush treatment used behind "Notes from the depot". */
-  clip-path: polygon(1% 19%, 7% 12%, 14% 17%, 22% 8%, 31% 13%, 42% 5%, 53% 12%, 64% 7%, 75% 14%, 85% 8%, 94% 16%, 100% 11%, 97% 34%, 100% 48%, 96% 64%, 99% 82%, 91% 88%, 81% 83%, 70% 94%, 59% 86%, 48% 95%, 37% 87%, 26% 94%, 16% 85%, 7% 91%, 0 77%, 4% 61%, 0 45%);
+  content: ''; position: absolute; z-index: -1; inset: 0;
+  /* A restrained ticket silhouette: clean body, small inward notches at both ends. */
+  clip-path: polygon(0 0, 100% 0, 100% 34%, 97.5% 50%, 100% 66%, 100% 100%, 0 100%, 0 66%, 2.5% 50%, 0 34%);
   background:
-    repeating-linear-gradient(4deg, transparent 0 3px, rgba(65, 45, 23, .13) 3px 4px),
-    repeating-linear-gradient(92deg, rgba(220, 197, 157, .18) 0 2px, rgba(130, 99, 59, .08) 2px 4px, transparent 4px 7px),
-    linear-gradient(100deg, rgba(151, 126, 88, .56), rgba(177, 151, 109, .64) 24%, rgba(163, 137, 96, .58) 72%, rgba(133, 109, 75, .5));
-  filter: drop-shadow(0 1px 1px rgba(0,0,0,.22));
-  opacity: .86; pointer-events: none;
+    linear-gradient(180deg, rgba(239, 224, 190, .13), transparent 48%, rgba(68, 48, 25, .08)),
+    #b6a17c;
+  box-shadow: inset 0 0 0 1px rgba(65, 48, 28, .42);
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,.24));
+  pointer-events: none;
+}
+.hero .cta::after {
+  content: ''; position: absolute; z-index: 0; top: 6px; bottom: 6px; right: 43px;
+  border-left: 1px dashed rgba(48, 39, 27, .48); pointer-events: none;
 }
 .hero .cta-copy { position: relative; z-index: 1; display: block; min-width: 0; }
 .hero .cta-label {
@@ -114,21 +115,19 @@
   font-weight: 700; line-height: 1.2; letter-spacing: .085em; text-transform: uppercase; white-space: nowrap;
 }
 .hero .cta-arrow {
-  position: relative; z-index: 1; display: inline-grid; place-items: center; flex: 0 0 30px;
-  width: 30px; height: 30px; box-sizing: border-box; border: 1.25px solid currentColor; border-radius: 50%;
-  font-family: var(--f-mono); font-size: 1.12rem; font-weight: 800; line-height: 1;
-  -webkit-text-stroke: .4px currentColor; text-shadow: 0 0 .5px currentColor;
-  transition: transform .22s ease, background .22s ease;
+  position: relative; z-index: 1; display: inline-grid; place-items: center; flex: 0 0 22px;
+  width: 22px; height: 22px; box-sizing: border-box; border: 1px solid currentColor; border-radius: 50%;
+  font-family: var(--f-mono); font-size: .88rem; font-weight: 800; line-height: 1;
+  -webkit-text-stroke: .3px currentColor; transition: transform .22s ease, background .22s ease;
 }
-.hero .cta:hover, .hero .cta:focus-visible {
-  transform: translateY(-1px); filter: brightness(1.08);
-}
-.hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translate(3px, -3px); background: rgba(33,24,15,.08); }
+.hero .cta:hover, .hero .cta:focus-visible { transform: translateY(-1px); filter: brightness(1.06); }
+.hero .cta:hover .cta-arrow, .hero .cta:focus-visible .cta-arrow { transform: translate(2px, -2px); background: rgba(48,39,27,.08); }
 .hero .cta:focus-visible { outline: 2px solid var(--parch); outline-offset: 5px; }
 @media (max-width: 760px) {
-  .hero .cta { width: 176px; min-height: 34px; gap: 8px; padding: 5px 10px 5px 11px; }
+  .hero .cta { width: 190px; min-height: 39px; gap: 8px; padding: 5px 8px 5px 12px; }
   .hero .cta-label { font-size: .68rem; letter-spacing: .075em; }
-  .hero .cta-arrow { flex-basis: 27px; width: 27px; height: 27px; font-size: 1rem; }
+  .hero .cta::after { right: 38px; }
+  .hero .cta-arrow { flex-basis: 20px; width: 20px; height: 20px; font-size: .8rem; }
 }
 @media (prefers-reduced-motion: reduce) { .hero .cta, .hero .cta-arrow { transition: none; } }
 
