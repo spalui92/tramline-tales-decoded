@@ -60,7 +60,7 @@ Just longer.
 
 Perhaps it is time to examine the report card of the examiner.
 
-## I. The stepchild of the Indian economy
+## The stepchild of the Indian economy
 
 Every March, a rather predictable sequence of developments unfolds across corporate India.
 
@@ -124,7 +124,7 @@ Which brings us to the first institution requiring an appraisal.
 
 The Indian household.
 
-## II. The shift that doesn't appear on the salary slip
+## The shift that doesn't appear on the salary slip
 
 PHOTO | The invisible economy — a Bengali woman cooking at home, West Bengal, 17 March 2022. Illustrative archival photograph. | A_Bengali_woman_cooking_at_noon.jpg | e/e8 | Billjones94 (Yogabrata Chakraborty); CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
@@ -194,7 +194,7 @@ Because the professional disadvantage of a woman does not necessarily begin when
 
 Sometimes, it begins several hours before she gets there.
 
-## III. The great Indian vanishing act
+## The great Indian vanishing act
 
 PHOTO | The workforce we underestimate — girls acquiring computer skills near Baroda, Gujarat. Archival context. | Computer_education_girls_Gujarat.jpg | b/b1 | © Yann Forget / Wikimedia Commons / CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/
 
@@ -290,7 +290,7 @@ It is whether they have meaningful opportunities to influence what happens insid
 
 ॥ “The glass ceiling is particularly convenient for the institution that can see through it without acknowledging its existence.” Editorial reflection
 
-## IV. Vietnam: The neighbour we should have been watching
+## Vietnam: The neighbour we should have been watching
 
 PHOTO | The historical starting point — the old streets of Hanoi, photographed in 1999. | Bustling_central_hanoi_1999.jpg | 4/41 | Bob Tubbs / Rnt20; public domain dedication | https://commons.wikimedia.org/wiki/File:Bustling_central_hanoi_1999.jpg
 
@@ -404,7 +404,7 @@ Nevertheless, Vietnam offers India something particularly valuable.
 
 A demonstration that the developmental position occupied by a country at one point in history need not become its permanent economic destiny.
 
-## V. Sri Lanka: The paradox that survived a sovereign debt crisis
+## Sri Lanka: The paradox that survived a sovereign debt crisis
 
 PHOTO | The Sri Lankan paradox — Colombo Port, June 2019. Archival context, preceding the debt crisis. | Colombo_Port.jpg | 0/01 | Prabathmt; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
@@ -476,7 +476,7 @@ There is a difference between identifying an indispensable component of a proble
 
 Sri Lanka reminds us of that distinction.
 
-## VI. Bangladesh: The country we might be underestimating
+## Bangladesh: The country we might be underestimating
 
 PHOTO | Bangladesh enters the conversation — a garment assembly line, July 2011. Archival context. | Garment_factory_in_Bangladesh_Women_working.jpg | a/a5 | Tareq Salahuddin / Flickr; CC BY 2.0 | https://creativecommons.org/licenses/by/2.0/
 
@@ -512,7 +512,7 @@ The challenge is to accomplish that transformation without treating worker welfa
 
 If the economic success of a garment depends upon the invisibility of the individual who manufactures it, the garment's apparent affordability may conceal a considerable social cost.
 
-## VII. The economics of an extra hour
+## The economics of an extra hour
 
 PHOTO | India's unfinished transformation — a woman construction worker in India, archival photograph. | India_on_the_road,_a_woman_constructor,_India,_2001.jpg | 6/63 | R Barraez D´Lucca / Flickr; CC BY 2.0 | https://creativecommons.org/licenses/by/2.0/
 
@@ -608,7 +608,7 @@ The institutional challenge is to transition from competing through the cost of 
 
 ॥ “A country cannot indefinitely substitute the availability of cheap human effort for the development of productive institutional capacity.” Editorial reflection
 
-## VIII. A salary slip from another decade
+## A salary slip from another decade
 
 There is an additional dimension to India's productivity conversation that deserves considerable attention.
 
@@ -662,7 +662,7 @@ A rising GDP does not automatically guarantee that an ordinary employee's abilit
 
 That relationship deserves a report card of its own.
 
-## IX. The placement brochure and the missing denominator
+## The placement brochure and the missing denominator
 
 Education occupies a particularly sacred position within the aspirational architecture of the Indian middle class.
 
@@ -742,7 +742,7 @@ A credible assessment of an educational institution must therefore examine what 
 
 ॥ “The highest package belongs to an individual. The placement conversion belongs to the institution.” Editorial reflection
 
-## X. The gig economy and the professional waiting room
+## The gig economy and the professional waiting room
 
 PHOTO | The economy of survival — a delivery partner in Bengaluru, January 2026. Illustrative photograph, not evidence about this individual's financial circumstances. | Swiggy_delivery_partner.jpg | 1/18 | SerChevalerie; CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/
 
@@ -808,7 +808,7 @@ The question is not simply whether artificial intelligence will replace workers.
 
 It is whether the institutions responsible for developing workers have equipped them to participate meaningfully in an economy undergoing technological transformation.
 
-## XI. What would the institutional appraisal look like?
+## What would the institutional appraisal look like?
 
 Let us temporarily borrow the vocabulary of the corporate performance management ecosystem.
 
@@ -874,7 +874,7 @@ Because talent management cannot meaningfully remain the exclusive intellectual 
 
 It is an economic development question.
 
-## XII. The cost of keeping women waiting
+## The cost of keeping women waiting
 
 In October 2024, the World Bank published a South Asia Development Update that examined, among other issues, the region's comparatively low female labour force participation.
 
