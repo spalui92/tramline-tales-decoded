@@ -8,7 +8,7 @@ summary: How India sidelined its women, mistook exhaustion for productivity and 
 colour: sindoor
 ---
 
-## PROLOGUE: THE REPORT CARD NOBODY WANTS TO RECEIVE
+## Prologue: The report card nobody wants to receive
 
 PHOTO | The promise of education — gold medals at the University College for Women, Osmania University, Hyderabad, 4 October 2018. Archival context. | The_Vice_President,_Shri_M._Venkaiah_Naidu_presenting_Gold_Medals_to_the_Students,_at_the_XIV_Convocation_of_University_College_for_Women,_Osmania_University,_in_Hyderabad_on_October_04,_2018.JPG | b/b8 | Vice President's Secretariat / Press Information Bureau, Government of India; GODL-India | https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
 
@@ -60,7 +60,7 @@ Just longer.
 
 Perhaps it is time to examine the report card of the examiner.
 
-## I. THE STEPCHILD OF THE INDIAN ECONOMY
+## I. The stepchild of the Indian economy
 
 Every March, a rather predictable sequence of developments unfolds across corporate India.
 
@@ -86,7 +86,7 @@ The corresponding figure for men?
 
 Vietnam, interestingly enough, presents a very different picture.
 
-### THE INSTITUTIONAL APPRAISAL: LABOUR FORCE PARTICIPATION, 2025
+### The institutional appraisal: Labour force participation, 2025
 
 India — men: 77.6%; women: 32.4%; gender participation gap: 45.2 percentage points.
 
@@ -124,7 +124,7 @@ Which brings us to the first institution requiring an appraisal.
 
 The Indian household.
 
-## II. THE SHIFT THAT DOESN'T APPEAR ON THE SALARY SLIP
+## II. The shift that doesn't appear on the salary slip
 
 PHOTO | The invisible economy — a Bengali woman cooking at home, West Bengal, 17 March 2022. Illustrative archival photograph. | A_Bengali_woman_cooking_at_noon.jpg | e/e8 | Billjones94 (Yogabrata Chakraborty); CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
@@ -194,7 +194,7 @@ Because the professional disadvantage of a woman does not necessarily begin when
 
 Sometimes, it begins several hours before she gets there.
 
-## III. THE GREAT INDIAN VANISHING ACT
+## III. The great Indian vanishing act
 
 PHOTO | The workforce we underestimate — girls acquiring computer skills near Baroda, Gujarat. Archival context. | Computer_education_girls_Gujarat.jpg | b/b1 | © Yann Forget / Wikimedia Commons / CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/
 
@@ -290,7 +290,7 @@ It is whether they have meaningful opportunities to influence what happens insid
 
 ॥ “The glass ceiling is particularly convenient for the institution that can see through it without acknowledging its existence.” Editorial reflection
 
-## IV. VIETNAM: THE NEIGHBOUR WE SHOULD HAVE BEEN WATCHING
+## IV. Vietnam: The neighbour we should have been watching
 
 PHOTO | The historical starting point — the old streets of Hanoi, photographed in 1999. | Bustling_central_hanoi_1999.jpg | 4/41 | Bob Tubbs / Rnt20; public domain dedication | https://commons.wikimedia.org/wiki/File:Bustling_central_hanoi_1999.jpg
 
@@ -404,7 +404,7 @@ Nevertheless, Vietnam offers India something particularly valuable.
 
 A demonstration that the developmental position occupied by a country at one point in history need not become its permanent economic destiny.
 
-## V. SRI LANKA: THE PARADOX THAT SURVIVED A SOVEREIGN DEBT CRISIS
+## V. Sri Lanka: The paradox that survived a sovereign debt crisis
 
 PHOTO | The Sri Lankan paradox — Colombo Port, June 2019. Archival context, preceding the debt crisis. | Colombo_Port.jpg | 0/01 | Prabathmt; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
@@ -428,7 +428,7 @@ The World Bank has documented persistent welfare challenges, elevated poverty an
 
 And yet, the 2025 labour productivity figures present us with the following arithmetic.
 
-### THE INSTITUTIONAL APPRAISAL: GDP GENERATED PER HOUR WORKED
+### The institutional appraisal: GDP generated per hour worked
 
 Sri Lanka: $18.22.
 
@@ -476,7 +476,7 @@ There is a difference between identifying an indispensable component of a proble
 
 Sri Lanka reminds us of that distinction.
 
-## VI. BANGLADESH: THE COUNTRY WE MIGHT BE UNDERESTIMATING
+## VI. Bangladesh: The country we might be underestimating
 
 PHOTO | Bangladesh enters the conversation — a garment assembly line, July 2011. Archival context. | Garment_factory_in_Bangladesh_Women_working.jpg | a/a5 | Tareq Salahuddin / Flickr; CC BY 2.0 | https://creativecommons.org/licenses/by/2.0/
 
@@ -512,7 +512,7 @@ The challenge is to accomplish that transformation without treating worker welfa
 
 If the economic success of a garment depends upon the invisibility of the individual who manufactures it, the garment's apparent affordability may conceal a considerable social cost.
 
-## VII. THE ECONOMICS OF AN EXTRA HOUR
+## VII. The economics of an extra hour
 
 PHOTO | India's unfinished transformation — a woman construction worker in India, archival photograph. | India_on_the_road,_a_woman_constructor,_India,_2001.jpg | 6/63 | R Barraez D´Lucca / Flickr; CC BY 2.0 | https://creativecommons.org/licenses/by/2.0/
 
@@ -608,7 +608,7 @@ The institutional challenge is to transition from competing through the cost of 
 
 ॥ “A country cannot indefinitely substitute the availability of cheap human effort for the development of productive institutional capacity.” Editorial reflection
 
-## VIII. A SALARY SLIP FROM ANOTHER DECADE
+## VIII. A salary slip from another decade
 
 There is an additional dimension to India's productivity conversation that deserves considerable attention.
 
@@ -662,7 +662,7 @@ A rising GDP does not automatically guarantee that an ordinary employee's abilit
 
 That relationship deserves a report card of its own.
 
-## IX. THE PLACEMENT BROCHURE AND THE MISSING DENOMINATOR
+## IX. The placement brochure and the missing denominator
 
 Education occupies a particularly sacred position within the aspirational architecture of the Indian middle class.
 
@@ -742,7 +742,7 @@ A credible assessment of an educational institution must therefore examine what 
 
 ॥ “The highest package belongs to an individual. The placement conversion belongs to the institution.” Editorial reflection
 
-## X. THE GIG ECONOMY AND THE PROFESSIONAL WAITING ROOM
+## X. The gig economy and the professional waiting room
 
 PHOTO | The economy of survival — a delivery partner in Bengaluru, January 2026. Illustrative photograph, not evidence about this individual's financial circumstances. | Swiggy_delivery_partner.jpg | 1/18 | SerChevalerie; CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/
 
@@ -808,7 +808,7 @@ The question is not simply whether artificial intelligence will replace workers.
 
 It is whether the institutions responsible for developing workers have equipped them to participate meaningfully in an economy undergoing technological transformation.
 
-## XI. WHAT WOULD THE INSTITUTIONAL APPRAISAL LOOK LIKE?
+## XI. What would the institutional appraisal look like?
 
 Let us temporarily borrow the vocabulary of the corporate performance management ecosystem.
 
@@ -874,7 +874,7 @@ Because talent management cannot meaningfully remain the exclusive intellectual 
 
 It is an economic development question.
 
-## XII. THE COST OF KEEPING WOMEN WAITING
+## XII. The cost of keeping women waiting
 
 In October 2024, the World Bank published a South Asia Development Update that examined, among other issues, the region's comparatively low female labour force participation.
 
@@ -938,7 +938,7 @@ Flowers are inexpensive.
 
 Structural reform is not.
 
-## EPILOGUE: WHO APPRAISES THE APPRAISERS?
+## Epilogue: Who appraises the appraisers?
 
 PHOTO | What India is capable of — ISRO scientist Ritu Karidal at the organisation in Bengaluru, September 2019. Archival context. | Ritu_Karidal_at_ISRO.jpg | e/e4 | Press Information Bureau, Government of India; GODL-India | https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
 
@@ -1019,33 +1019,3 @@ What if its custodians simply failed to realise its potential?
 Perhaps the time has come to reverse the direction of the performance appraisal.
 
 Who, after all, appraises the appraisers?
-
-## RESEARCH NOTES AND SOURCES
-
-This is a data-backed editorial, not a completed original field investigation. It distinguishes aggregate labour productivity from individual performance, internationally harmonised estimates from domestic survey estimates, and statistical associations from demonstrated causal relationships. Historical productivity estimates are from a secondary reproduction of ILO-modelled data and may be revised. Photographs are illustrative archival context; they are not evidence of discrimination against the people depicted. Photographs are linked to the original Commons files and their stated licences.
-
-SOURCE | Editorial catalyst | Raj Shamani in conversation with Sandeep Das — https://youtu.be/R3a6Ds5fjbw
-
-SOURCE | Labour productivity | ILOSTAT — https://ilostat.ilo.org/data/ ; comparative hourly series reproduced by Nations Inquiry: https://nationsinquiry.com/datasets/productivity-per-hour/2010 ; https://nationsinquiry.com/datasets/productivity-per-hour/2015 ; https://nationsinquiry.com/datasets/productivity-per-hour/2020 ; https://nationsinquiry.com/datasets/productivity-per-hour/2025
-
-SOURCE | Labour force participation | World Bank Gender Data Portal — https://genderdata.worldbank.org/en/economies/india ; https://genderdata.worldbank.org/en/economies/vietnam
-
-SOURCE | Unpaid domestic work | MoSPI, Time Use Survey 2024 — https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2106113
-
-SOURCE | Domestic employment estimates | Ministry of Statistics and Programme Implementation, Periodic Labour Force Survey — https://www.mospi.gov.in/
-
-SOURCE | Corporate representation | PRIME Database Group findings, March 2026, reported by Business Standard — https://www.business-standard.com/industry/news/women-still-under-represented-in-top-corporate-roles-prime-database-report-126030700308_1.html
-
-SOURCE | Vietnam industrial transformation | World Bank, Viet Nam 2045: Trading Up in a Changing World — https://www.worldbank.org/en/country/vietnam/publication/viet-nam-2045-trading-up-in-a-changing-world
-
-SOURCE | Vietnam development and care work | World Bank country overview — https://www.worldbank.org/en/country/vietnam/overview ; ILO, Informal employment in Viet Nam through a gender lens — https://www.ilo.org/publications/research-report-informal-employment-viet-nam-through-gender-lens
-
-SOURCE | Sri Lanka | World Bank, Sri Lanka Development Update — https://www.worldbank.org/en/country/srilanka/publication/development-update
-
-SOURCE | Bangladesh garment industry | ILO, The Rana Plaza disaster, ten years on — https://webapps.ilo.org/infostories/en-GB/Stories/Country-Focus/rana-plaza.html
-
-SOURCE | Employment, earnings and education | ILO and Institute for Human Development, India Employment Report 2024 — https://www.ilo.org/publications/india-employment-report-2024-youth-employment-education-and-skills
-
-SOURCE | Placement data | National Institutional Ranking Framework — https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html
-
-SOURCE | Gender participation and growth | World Bank, South Asia Development Update, October 2024 — https://www.worldbank.org/en/news/press-release/2024/10/10/south-asia-s-growth-outpaces-expectations-more-jobs-for-women-needed-to-unlock-full-potential
