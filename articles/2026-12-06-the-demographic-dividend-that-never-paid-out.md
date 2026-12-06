@@ -10,7 +10,7 @@ colour: sindoor
 
 ## Prologue: The report card nobody wants to receive
 
-PHOTO | The promise of education — gold medals at the University College for Women, Osmania University, Hyderabad, 4 October 2018. Archival context. | The_Vice_President,_Shri_M._Venkaiah_Naidu_presenting_Gold_Medals_to_the_Students,_at_the_XIV_Convocation_of_University_College_for_Women,_Osmania_University,_in_Hyderabad_on_October_04,_2018.JPG | b/b8 | Vice President's Secretariat / Press Information Bureau, Government of India; GODL-India | https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+PHOTO | Before the appraisal begins — young women receiving their university gold medals in Hyderabad, 2018. | The_Vice_President,_Shri_M._Venkaiah_Naidu_presenting_Gold_Medals_to_the_Students,_at_the_XIV_Convocation_of_University_College_for_Women,_Osmania_University,_in_Hyderabad_on_October_04,_2018.JPG | b/b8 | Vice President's Secretariat / Press Information Bureau, Government of India; GODL-India | https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
 
 There is something remarkably fascinating about the Indian relationship with ambition.
 
@@ -126,7 +126,7 @@ The Indian household.
 
 ## The shift that doesn't appear on the salary slip
 
-PHOTO | The invisible economy — a Bengali woman cooking at home, West Bengal, 17 March 2022. Illustrative archival photograph. | A_Bengali_woman_cooking_at_noon.jpg | e/e8 | Billjones94 (Yogabrata Chakraborty); CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
+PHOTO | The working day before the working day — domestic labour in a Bengali household, 2022. | A_Bengali_woman_cooking_at_noon.jpg | e/e8 | Billjones94 (Yogabrata Chakraborty); CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
 The Ministry of Statistics and Programme Implementation conducted its second nationwide Time Use Survey in 2024.
 
@@ -164,7 +164,7 @@ Time is also an instrument of professional mobility.
 
 The availability of time influences an individual's ability to acquire new capabilities, pursue opportunities, recover from demanding work and participate in the informal networks through which careers frequently advance.
 
-PHOTO | The price of participation — women waiting for a train at Borivali railway station, Mumbai. Archival context. | Group_of_women_waiting_at_Borivali_Station_in_Mumbai.jpg | 1/1e | zadeus / Flickr; CC BY-SA 2.0 | https://creativecommons.org/licenses/by-sa/2.0/
+PHOTO | The journey to opportunity — women waiting for a train at Mumbai's Borivali station. | Group_of_women_waiting_at_Borivali_Station_in_Mumbai.jpg | 1/1e | zadeus / Flickr; CC BY-SA 2.0 | https://creativecommons.org/licenses/by-sa/2.0/
 
 And here, the Indian household intersects rather inconveniently with the Indian workplace.
 
@@ -196,7 +196,7 @@ Sometimes, it begins several hours before she gets there.
 
 ## The great Indian vanishing act
 
-PHOTO | The workforce we underestimate — girls acquiring computer skills near Baroda, Gujarat. Archival context. | Computer_education_girls_Gujarat.jpg | b/b1 | © Yann Forget / Wikimedia Commons / CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/
+PHOTO | Potential in the making — girls acquiring computer skills in Gujarat. | Computer_education_girls_Gujarat.jpg | b/b1 | © Yann Forget / Wikimedia Commons / CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/
 
 Where exactly do the women disappear?
 
@@ -292,7 +292,7 @@ It is whether they have meaningful opportunities to influence what happens insid
 
 ## Vietnam: The neighbour we should have been watching
 
-PHOTO | The historical starting point — the old streets of Hanoi, photographed in 1999. | Bustling_central_hanoi_1999.jpg | 4/41 | Bob Tubbs / Rnt20; public domain dedication | https://commons.wikimedia.org/wiki/File:Bustling_central_hanoi_1999.jpg
+PHOTO | Before the transformation — a bustling Hanoi street in 1999. | Bustling_central_hanoi_1999.jpg | 4/41 | Bob Tubbs / Rnt20; public domain dedication | https://commons.wikimedia.org/wiki/File:Bustling_central_hanoi_1999.jpg
 
 Vietnam's contemporary economic identity becomes particularly fascinating when juxtaposed with its historical circumstances.
 
@@ -358,7 +358,7 @@ The relative reversal becomes considerably more interesting than a simplistic na
 
 ### Where did the additional productivity come from?
 
-PHOTO | Vietnam's industrial workforce — women operating machinery in a silk factory, Dalat, 2012. Archival context. | Vie12-292_Seidenfabrik.jpg | 8/8c | Lusi Lindwurm; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
+PHOTO | From labour to productive capacity — women operating machinery in a Vietnamese silk factory, 2012. | Vie12-292_Seidenfabrik.jpg | 8/8c | Lusi Lindwurm; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
 Part of the explanation resides in the structural transformation of Vietnam's economy.
 
@@ -382,7 +382,7 @@ The existence of higher female participation and higher hourly productivity does
 
 Greater participation directly expands the amount of labour available to an economy. Whether it also increases output per hour depends on the quality of employment, sectoral composition, access to capital, technological capabilities and a range of complementary factors.
 
-PHOTO | From local markets to global markets — a container ship at the Hai Phong International Container Terminal, 27 July 2022. | Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg | 2/2b | Nathan.cima; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
+PHOTO | An economy connected to the world — Hai Phong's international container terminal, 2022. | Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg | 2/2b | Nathan.cima; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
 Vietnam's own economic model also presents vulnerabilities.
 
@@ -406,7 +406,7 @@ A demonstration that the developmental position occupied by a country at one poi
 
 ## Sri Lanka: The paradox that survived a sovereign debt crisis
 
-PHOTO | The Sri Lankan paradox — Colombo Port, June 2019. Archival context, preceding the debt crisis. | Colombo_Port.jpg | 0/01 | Prabathmt; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
+PHOTO | Beyond the crisis headlines — Colombo Port in 2019. | Colombo_Port.jpg | 0/01 | Prabathmt; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
 In 2022, Sri Lanka witnessed an economic catastrophe.
 
@@ -478,7 +478,7 @@ Sri Lanka reminds us of that distinction.
 
 ## Bangladesh: The country we might be underestimating
 
-PHOTO | Bangladesh enters the conversation — a garment assembly line, July 2011. Archival context. | Garment_factory_in_Bangladesh_Women_working.jpg | a/a5 | Tareq Salahuddin / Flickr; CC BY 2.0 | https://creativecommons.org/licenses/by/2.0/
+PHOTO | The hands behind an export economy — Bangladesh's garment workers, 2011. | Garment_factory_in_Bangladesh_Women_working.jpg | a/a5 | Tareq Salahuddin / Flickr; CC BY 2.0 | https://creativecommons.org/licenses/by/2.0/
 
 The Indian public discourse surrounding Bangladesh frequently gravitates towards political developments, diplomatic tensions, border management and migration.
 
@@ -514,7 +514,7 @@ If the economic success of a garment depends upon the invisibility of the indivi
 
 ## The economics of an extra hour
 
-PHOTO | India's unfinished transformation — a woman construction worker in India, archival photograph. | India_on_the_road,_a_woman_constructor,_India,_2001.jpg | 6/63 | R Barraez D´Lucca / Flickr; CC BY 2.0 | https://creativecommons.org/licenses/by/2.0/
+PHOTO | The labour behind India's growth — a woman construction worker, 2001. | India_on_the_road,_a_woman_constructor,_India,_2001.jpg | 6/63 | R Barraez D´Lucca / Flickr; CC BY 2.0 | https://creativecommons.org/licenses/by/2.0/
 
 Indian corporate discourse periodically rediscovers its fascination with the working week.
 
@@ -744,7 +744,7 @@ A credible assessment of an educational institution must therefore examine what 
 
 ## The gig economy and the professional waiting room
 
-PHOTO | The economy of survival — a delivery partner in Bengaluru, January 2026. Illustrative photograph, not evidence about this individual's financial circumstances. | Swiggy_delivery_partner.jpg | 1/18 | SerChevalerie; CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/
+PHOTO | Between opportunity and uncertainty — a Bengaluru delivery partner, 2026. | Swiggy_delivery_partner.jpg | 1/18 | SerChevalerie; CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/
 
 The young individual who fails to secure employment commensurate with their qualifications does not necessarily disappear from economic activity.
 
@@ -940,7 +940,7 @@ Structural reform is not.
 
 ## Epilogue: Who appraises the appraisers?
 
-PHOTO | What India is capable of — ISRO scientist Ritu Karidal at the organisation in Bengaluru, September 2019. Archival context. | Ritu_Karidal_at_ISRO.jpg | e/e4 | Press Information Bureau, Government of India; GODL-India | https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+PHOTO | When opportunity meets capability — ISRO scientist Ritu Karidal, 2019. | Ritu_Karidal_at_ISRO.jpg | e/e4 | Press Information Bureau, Government of India; GODL-India | https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
 
 India does not suffer from an absence of ambition.
 
