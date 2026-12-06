@@ -75,9 +75,9 @@ const favicon = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www
     <span class="brand-text"><strong>Tramline Tales</strong><em>Notes from the depot</em></span>
   </a>
   <nav class="nav mono" id="site-nav" aria-label="Main">
-    {KINDS.map((k, i) => (
+    {KINDS.map((k) => (
       <a href={href(`${SECTIONS[k].dir}/`)} data-cursor="link" data-kind={k} aria-current={page === 'archive' && Astro.url.pathname.includes(`/${SECTIONS[k].dir}/`) ? 'page' : undefined}>
-        {i === 0 ? <><span>random curly</span><span>tales</span></> : SECTIONS[k].label.toLowerCase()}
+        {SECTIONS[k].label}
       </a>
     ))}
     <a class="nav-extra" href={href('#about')} data-cursor="link">About</a>
