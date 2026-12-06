@@ -42,7 +42,6 @@ const IMAGE_OVERRIDES: Record<string, string> = {
 };
 
 const compactPhotoCredits = tale.slug === '2026-12-06-the-demographic-dividend-that-never-paid-out';
-const remotePhotos = tale.body.filter((b) => b.t === 'remote-photo');
 let section = 0, photo = 0;
 const isNewest = next.no === 1 && siblings.length > 1;
 const lower = sec.singular.toLowerCase();
@@ -124,7 +123,9 @@ const jsonld = {
               <div class="card">
                 <Clip class="pclip" />
                 <div class="img" data-clip>
-                  <img src={b.src} alt={b.caption} loading="lazy" decoding="async" referrerpolicy="no-referrer" style="width:100%;height:auto;object-fit:contain" />
+                  {compactPhotoCredits
+                    ? <a href={b.source} target="_blank" rel="noopener noreferrer" aria-label={`${b.caption} — ${b.credit}; photo and licence information`}><img src={b.src} alt={b.caption} loading="lazy" decoding="async" referrerpolicy="no-referrer" style="width:100%;height:auto;object-fit:contain" /></a>
+                    : <img src={b.src} alt={b.caption} loading="lazy" decoding="async" referrerpolicy="no-referrer" style="width:100%;height:auto;object-fit:contain" />}
                 </div>
                 <figcaption>{b.caption}{!compactPhotoCredits && <small> <a href={b.source} target="_blank" rel="noopener noreferrer">{b.credit}</a> · <a href={b.license} target="_blank" rel="noopener noreferrer">Licence</a></small>}</figcaption>
               </div>
@@ -159,15 +160,6 @@ const jsonld = {
         );
       })}
 
-      {compactPhotoCredits && remotePhotos.length > 0 && (
-        <details class="compact-photo-credits">
-          <summary>Photo credits</summary>
-          <ol>
-            {remotePhotos.map((b) => <li>{b.caption} — <a href={b.source} target="_blank" rel="noopener noreferrer">{b.credit}</a> · <a href={b.license} target="_blank" rel="noopener noreferrer">Licence</a></li>)}
-          </ol>
-        </details>
-      )}
-
       <div class="signoff" data-signoff>
         <div class="sign">&mdash; {cfg.initials}<small>{cfg.author} · {cfg.stampPlace}</small></div>
         <Stamp date={tale.date} id={tale.slug} />
@@ -190,10 +182,6 @@ const jsonld = {
 </Base>
 
 <style is:global>
-  .compact-photo-credits { margin: 24px 0; font-size: 0.8rem; line-height: 1.5; }
-  .compact-photo-credits summary { cursor: pointer; }
-  .compact-photo-credits ol { margin: 12px 0; padding-inline-start: 1.5rem; }
-  .compact-photo-credits li { margin: 8px 0; }
 
   /* Source acknowledgements: an editorial ledger with generous, readable columns. */
   .source-table-wrap {
