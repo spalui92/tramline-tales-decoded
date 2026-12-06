@@ -34,6 +34,7 @@ export type Block =
   | { t: 'list'; items: { mark: string; x: string }[] }
   | { t: 'post'; items: { line: string; gloss: string }[] }
   | { t: 'credits'; items: { title: string; detail: string }[] }
+  | { t: 'remote-photo'; caption: string; src: string; source: string; credit: string; license: string }
   | { t: 'img'; caption: string; src: string; image: ImageMetadata };
 
 // The editorial lines are configured here. Set `kind:` in an article's header to choose one;
@@ -118,6 +119,16 @@ function parse(file: string, text: string) {
   for (let chunk of body.trim().split(/\n\s*\n/)) {
     chunk = chunk.split(/\s+/).join(' ').trim();
     if (!chunk) continue;
+    // Licensed Commons photos: retain the original file and attribution links.
+    if (chunk.startsWith('PHOTO | ')) {
+      const parts = chunk.split(' | ');
+      if (parts.length !== 6) throw new Error(name + ': malformed PHOTO block');
+      const [, caption, filename, hash, credit, license] = parts;
+      if (!/^[a-f0-9]\\/[a-f0-9]{2}$/.test(hash) || !/\\.(jpe?g|png|webp)$/i.test(filename) || !license.startsWith('https://')) throw new Error(name + ': invalid photo source');
+      const encoded = encodeURIComponent(filename);
+      blocks.push({ t: 'remote-photo', caption, src: 'https://upload.wikimedia.org/wikipedia/commons/' + hash + '/' + encoded, source: 'https://commons.wikimedia.org/wiki/File:' + encoded, credit, license });
+      continue;
+    }
     const img = chunk.match(/^!\[(.*?)\]\((.+?)\)$/);
     if (img) {
       const src = img[2].trim().replace(/^\.?\//, '');

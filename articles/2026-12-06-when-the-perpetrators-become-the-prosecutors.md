@@ -12,6 +12,8 @@ An investigative editorial documenting developments between May and December 202
 
 ## PROLOGUE: THE TSUNAMI THAT WAS SUPPOSED TO CHANGE EVERYTHING
 
+PHOTO | The mandate — voters queuing in Howrah Dakshin on 29 April 2026. | Voters_standing_in_a_queue_to_cast_their_votes_at_a_polling_station_during_the_2nd_phase_of_West_Bengal_Assembly_Election_2026_at_Howrah_Dakshin_Assembly_constituency,_in_West_Bengal_on_April_29,_2026_(1).jpg | 1/12 | Election Commission of India / PIB; GODL-India (Commons licence review pending) | https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+
 Bengal witnessed a political tsunami in May.
 
 Fifteen years of political incumbency came to an end. The corridors of power acquired new occupants. The electoral arithmetic underwent a dramatic recalibration. Saffron replaced green as the dominant political colour of the state.
@@ -65,6 +67,8 @@ India provides the larger context.
 And the uniform, rather fittingly, remains the recurring motif.
 
 ## I. NEW GOVERNMENT. OLD MACHINERY?
+
+PHOTO | The earlier mandate — voters at Uluberia, 6 April 2021. Archival context. | Voters_standing_in_the_queue_to_cast_their_votes,_at_a_polling_booth,_during_the_third_phase_of_the_West_Bengal_Assembly_Election,_in_Uluberia,_West_Bengal_on_April_06,_2021.jpg | 2/2a | Election Commission of India / PIB; GODL-India | https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
 
 The first signs of administrative discomfort appeared almost immediately after Bengal's electoral verdict.
 
@@ -121,6 +125,10 @@ Because that seemingly mundane administrative exercise can mean considerably mor
 ॥ “Changing the government is an electoral achievement. Changing the relationship between the citizen and the state is an institutional one.” Editorial reflection
 
 ## II. JADAVPUR: THE SPECTATORS IN UNIFORM
+
+PHOTO | The gates of disagreement — Jadavpur University Gate 4, 8 January 2015. Archival context, not the 2026 attack. | Gate_4_-_Jadavpur_University_-_188_Raja_Subodh_Chandra_Mullick_Road_-_Kolkata_2015-01-08_2419.JPG | c/cd | Biswarup Ganguly; CC BY 3.0 | https://creativecommons.org/licenses/by/3.0/
+
+PHOTO | The university's Arts Faculty approach. Archival campus photograph, not incident evidence. | Jadavpur_University_Arts_Gachchtola.jpg | 4/4f | Gourav Ghosh; CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/
 
 Jadavpur University has never been particularly adept at remaining politically inconspicuous.
 
@@ -181,6 +189,10 @@ It needs one that protects them.
 There is a considerable difference.
 
 ## III. WHEN BOOKS BECOME BATTLEGROUNDS
+
+PHOTO | The Bengali relationship with books — College Street, 8 June 2022. Archival context. | Roadside_book_stall_and_bookseller_at_College_Street,_in_Kolkata,_West_Bengal,_India,_photographed_by_Yogabrata_Chakraborty,_on_June_8,_2022.jpg | 3/3a | Yogabrata Chakraborty (Billjones94); CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
+
+PHOTO | Closed bookshops at College Street, 29 May 2022. Archival context; not a photograph of vandalism. | Closed_book_shops_at_College_Street.jpg | a/a3 | Yogabrata Chakraborty (Billjones94); CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
 There is something distinctly Bengali about encountering a political bookstall while pandal-hopping during Durga Puja.
 
@@ -253,6 +265,8 @@ The most effective rebuttal to literature remains literature.
 An earthmover, despite its considerable mechanical capabilities, is a rather inadequate instrument of intellectual engagement.
 
 ## IV. A TALE OF TWO STREETS: CHORBAGAN AND JADAVPUR
+
+PHOTO | Durga Puja crowds at College Square, 30 September 2022. Archival context; not Chorbagan or the 2026 disaster. | People_at_the_pandal_of_College_Square_Sarbojonin_Durgotsav_(Durga_Puja)_in_College_Street,_Kolkata,_West_Bengal.jpg | 9/9d | Yogabrata Chakraborty (Billjones94); CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
 17 October 2026.
 
@@ -333,6 +347,8 @@ It is equally about whether that authority is exercised where citizens need it m
 ॥ “The efficiency of a police force cannot be measured solely by the speed with which it enforces an order. It must also be measured by its ability to prevent a foreseeable tragedy.” Editorial reflection
 
 ## V. THE ENCOUNTER CULTURE: JUSTICE WITHOUT A TRIAL
+
+PHOTO | The constitutional framework — photograph of the Indian Constitution, 2018. | Constitution_of_India_.jpg | 2/2d | Shubhsadhwani; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
 The word encounter has acquired an extraordinary degree of elasticity within India's public vocabulary.
 
@@ -431,6 +447,8 @@ The appropriate response to delayed justice is institutional reform.
 Not the elimination of the distinction between accusation and guilt.
 
 ## VI. BEHIND CLOSED DOORS: THE CUSTODIAL PARADOX
+
+PHOTO | A police station in India, illustrative archival photograph. No connection to the alleged custodial incidents. | Indian_police_station.jpg | f/f4 | Myuoh kaka roi; CC0 | https://creativecommons.org/publicdomain/zero/1.0/
 
 There is something inherently paradoxical about custodial violence.
 
@@ -630,6 +648,8 @@ It is a signature that never materialises.
 
 ## IX. POLICING THE RIGHT TO DISAGREE
 
+PHOTO | A Kolkata policeman facing women in a protest march, 2005. Archival context. | India_-_Kolkata_policeman_-_2992.jpg | 6/65 | © Jorge Royan; CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/
+
 Democracy has always had a slightly inconvenient relationship with disagreement.
 
 Citizens rarely organise demonstrations to communicate their complete satisfaction with the prevailing state of affairs.
@@ -675,6 +695,8 @@ A functioning democracy requires both responsible protest and responsible polici
 The existence of one obligation does not negate the other.
 
 ## X. WHO POLICES THE POLICE?
+
+PHOTO | Lalbazar, headquarters of Kolkata Police, 24 September 2019. Archival context. | Kolkata_Lalbazar01.jpg | f/ff | Tarunsamanta; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
 On 28 November, The Indian Express published a report concerning the five fatal police encounters recorded in Bengal since the BJP came to power.
 
@@ -874,6 +896,8 @@ That distinction should remain central to the conversation.
 
 ## EPILOGUE: THE REPUBLIC VERSUS THE RULE OF THE UNIFORM
 
+PHOTO | The republic speaks — Reclaim the Night demonstration, Howrah, 4 September 2024. Archival context. | Reclaim_The_Night_-_Raat_Dakhal_Karo_-_Protest_Demonstration_Against_9th_August_2024_On_Duty_Doctor_Rape-Murder_Incident_Of_RG_Kar_Medical_College_And_Hospital_Kolkata_-_Howrah_2024-09-04_08590.jpg | 4/43 | Biswarup Ganguly; CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/
+
 Seven months after Bengal's political tsunami, the questions surrounding its administrative canvas remain pertinent.
 
 The BJP's electoral victory represented a decisive political transformation.
@@ -977,6 +1001,8 @@ SOURCE | Times of India, 5 December 2026 | Justice Bhuyan's memorial lecture: ht
 SOURCE | LiveLaw, 4 December 2026 | Justice Bhuyan on encounter philosophy: https://www.livelaw.in/top-stories/justice-ujjal-bhuyan-human-rights-justice-kt-desai-lecture-561266
 
 ## POSTSCRIPT: THE CONSTITUTION HAS THE LAST WORD
+
+PHOTO | The constitutional safeguard — Supreme Court of India premises, 21 August 2018. Archival photograph. | Inside_the_Supreme_Court_of_India._12.jpg | 6/6e | Pinakpani; CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
 
 Throughout this editorial, we have questioned the concentration of power, the inadequacy of accountability and the fragile distinction between law enforcement and the arbitrary exercise of authority.
 
