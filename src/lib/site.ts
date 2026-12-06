@@ -124,7 +124,7 @@ function parse(file: string, text: string) {
       const parts = chunk.split(' | ');
       if (parts.length !== 6) throw new Error(name + ': malformed PHOTO block');
       const [, caption, filename, hash, credit, license] = parts;
-      if (!/^[a-f0-9]\\/[a-f0-9]{2}$/.test(hash) || !/\\.(jpe?g|png|webp)$/i.test(filename) || !license.startsWith('https://')) throw new Error(name + ': invalid photo source');
+      if (!/^[a-f0-9]\/[a-f0-9]{2}$/.test(hash) || !/\.(jpe?g|png|webp)$/i.test(filename) || !license.startsWith('https://')) throw new Error(name + ': invalid photo source');
       const encoded = encodeURIComponent(filename);
       blocks.push({ t: 'remote-photo', caption, src: 'https://upload.wikimedia.org/wikipedia/commons/' + hash + '/' + encoded, source: 'https://commons.wikimedia.org/wiki/File:' + encoded, credit, license });
       continue;
